@@ -32,6 +32,17 @@ The production pipeline follows the same flow but is triggered by **creating a r
 5. **Deployment** - OpenShift detects new image and automatically deploys to cluster
 6. **Live** - Application is available online
 
+## Manual Deployment
+OpenShift checks quay.io every ~15 minutes. For quicker deployment or if it does not trigger as expected, you can manually force OpenShift to pull the latest image from the registry. When logged in to OpenShift run this command:
+```
+oc import-image ohtu-faded-parsons:<tag> -n timed-parsons
+```
+And if the rollout does not trigger automatically, it can be forced by:
+```
+oc rollout restart deployment/faded-parsons-<tag> -n timed-parsons
+```
+Replace `<tag>` with `staging` or `production` depending on the target environment.
+
 ## Environments
 
 | Environment | Trigger | Deployment Target |
