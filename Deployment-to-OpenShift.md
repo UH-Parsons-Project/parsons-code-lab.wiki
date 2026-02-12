@@ -21,7 +21,7 @@ flowchart TD
 ```
 
 ### Production Environment
-The production pipeline follows the same flow but is triggered by **creating a release** instead of pushing to main.
+The production pipeline follows the same flow but deploys to the **production cluster** and is triggered by **creating a release** instead of pushing to main.
 
 ## Pipeline Stages
 
