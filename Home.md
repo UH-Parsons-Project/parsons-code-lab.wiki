@@ -1,1 +1,1 @@
-Welcome to the faded-parsons-static wiki!
+Welcome to the parson-code-lab wiki!
