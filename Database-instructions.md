@@ -27,6 +27,11 @@ The database connection string is in the following format:
 postgres://<user>:<password>@<db-host>:5432/<database-name>?ssl=true
 ```
 
+### Alternatively this might work:
+```
+psql "postgres://<user>:<password>@<db-host>:5432/<database-name>?ssl=true"
+```
+
 ### Connection String Parameters
 
 When defining the connection string, consider the following points:
