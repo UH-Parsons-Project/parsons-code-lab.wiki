@@ -1,6 +1,6 @@
 # Backend Wiki
 
-This wiki documents the architecture, data flow, and components of the Faded Parsons Problems backend — a FastAPI application backed by PostgreSQL (via SQLAlchemy async).
+This wiki documents the architecture, data flow, and components of the Parsons Code Lab backend — a FastAPI application backed by PostgreSQL (via SQLAlchemy async).
 
 # Table of Contents
 
