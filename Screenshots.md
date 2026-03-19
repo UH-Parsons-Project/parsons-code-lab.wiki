@@ -1,8 +1,8 @@
 ## Frontpage
 ![frontpage](https://github.com/UH-Parsons-Project/parsons-code-lab/blob/main/documentation/pictures/frontpage.png)
 
-## Student nickname page
-![student nickname page](https://github.com/UH-Parsons-Project/parsons-code-lab/blob/main/documentation/pictures/student_nickname_page.png)
+## Student landing page
+![student nickname page](https://github.com/UH-Parsons-Project/parsons-code-lab/blob/main/documentation/pictures/student_landing_page.png)
 
 ## Student exercises page
 ![student exercises page](https://github.com/UH-Parsons-Project/parsons-code-lab/blob/main/documentation/pictures/student_exercises_page.png)
