@@ -1,0 +1,45 @@
+# Parsons Code Lab
+
+> [!NOTE]
+> This wiki is intended for developers. For general usage instructions, see the [live site](https://parsonscodelab.web.helsinki.fi/).
+
+Parsons Code Lab is a web tool for practicing programming through **Faded Parsons Problems** — exercises where students rearrange code blocks and fill in blanks to build working programs. Teachers get a dashboard with extensive statistics to follow student progress.
+
+A software engineering project by students from the University of Helsinki
+
+---
+
+## Wiki Pages
+
+- [Setup & Installation](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Setup)
+- [Admin and Token Usage](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Admin-and-Token)
+- [Backend](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Backend)
+- [Database Instructions](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Database-instructions)
+- [Database Tables](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Database-tables)
+- [Deployment to OpenShift](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Deployment-to-OpenShift)
+- [Tests](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Tests)
+- [Screenshots](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Screenshots)
+
+---
+
+## Key Concepts
+
+| Term | Description |
+|------|-------------|
+| Faded Parsons Problem | An exercise where students arrange code blocks and fill in missing parts |
+| Task Set | A collection of exercises shared with students via a unique URL |
+| Token | A one-time registration code issued by an admin to create teacher accounts |
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Backend | Python, FastAPI, Uvicorn |
+| Database | PostgreSQL (asyncpg + SQLAlchemy) |
+| Auth | PyJWT, bcrypt |
+| Frontend | JavaScript, HTML, CSS |
+| Containerization | Docker |
+| Testing | Pytest, Playwright (E2E) |
+| CI/CD | GitHub Actions |
