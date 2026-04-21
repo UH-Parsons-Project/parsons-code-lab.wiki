@@ -1,6 +1,8 @@
-### Run all tests at once:
+### Run all tests at once (recomemded no need for dependencies):
 
 Run Pytest unittests and Playwright E2E-tests simultaneously.
+
+You need .env file to define token exaple TEACHER_REGISTRATION_TOKEN=token
 
 ```
 ./scripts/run-all-tests.sh
