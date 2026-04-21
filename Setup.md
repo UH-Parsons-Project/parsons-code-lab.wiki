@@ -8,7 +8,7 @@ git clone https://github.com/UH-Parsons-Project/parsons-code-lab.git
 
 ## Docker & Docker Compose
 
-This project provides Docker and `docker compose` configurations for running the whole stack. Install Docker Engine and Docker Compose before using the Docker-based workflows.
+This project provides `Docker and `docker compose` configurations for running the whole stack. Install Docker Engine and Docker Compose before using the Docker-based workflows.
 
 Follow the official Docker install instructions for your OS: https://docs.docker.com/engine/install/
 
