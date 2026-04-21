@@ -17,4 +17,5 @@
 ![schema](https://github.com/UH-Parsons-Project/parsons-code-lab/blob/main/documentation/pictures/schema.jpg)
 
 ## UML chart
+Describes the original vision for the project, where students didn't log in to the site.
 ![uml chart](https://github.com/UH-Parsons-Project/parsons-code-lab/blob/main/documentation/pictures/uml_chart.jpg)
