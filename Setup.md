@@ -13,3 +13,10 @@ This project provides `Docker` and `docker compose` configurations for running t
 Follow the official Docker install instructions for your OS: https://docs.docker.com/engine/install/
 
 If you prefer Docker Desktop (macOS/Windows) that is also supported.
+
+## Running the project
+After installing Docker, run the following command:
+
+```
+docker compose --profile web up --build
+```
