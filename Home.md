@@ -5,6 +5,8 @@
 
 Parsons Code Lab is a web tool for practicing programming through **Faded Parsons Problems** — exercises where students rearrange code blocks and fill in blanks to build working programs. Teachers get a dashboard with extensive statistics to follow student progress.
 
+There are two separate flows: teachers and students. To register as a teacher you need a registration token issued by an admin. For the student flow you need a task-set link from a teacher; after visiting the link you can register as a student if you do not already have an account.
+
 A software engineering project by students from the University of Helsinki
 
 ---
