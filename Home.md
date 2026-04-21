@@ -37,9 +37,12 @@ A software engineering project by students from the University of Helsinki
 | Layer | Technology |
 |-------|------------|
 | Backend | Python, FastAPI, Uvicorn |
-| Database | PostgreSQL (asyncpg + SQLAlchemy) |
+| Database | PostgreSQL (asyncpg + SQLAlchemy), Alembic (migrations) |
+| Schemas | Pydantic (request/response schemas) |
 | Auth | PyJWT, bcrypt |
-| Frontend | JavaScript, HTML, CSS |
-| Containerization | Docker |
-| Testing | Pytest, Playwright (E2E) |
+| Frontend | JavaScript, HTML, CSS, jQuery |
+| Frontend build/tooling | Node, NPM, Rollup (build) |
+| Containerization | Docker, Docker Compose; multiple Dockerfiles (prod/staging/test/unittest) |
+| Linting & Formatting | pylint (Python); ESLint, Prettier (JS) |
+| Testing | Pytest, Playwright (E2E), coverage.py |
 | CI/CD | GitHub Actions |
