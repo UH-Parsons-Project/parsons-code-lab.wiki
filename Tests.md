@@ -36,3 +36,40 @@ Tests use Playwright's global setup to reset the database before running each te
 ```
 docker compose --profile test up --build --abort-on-container-exit --exit-code-from test
 ```
+
+### Playwright test coverage
+
+#### Frontend & UI (`frontpage.spec.js`)
+- Logo visibility and branding
+- Login form visibility and validation
+- Access control (hiding buttons when logged out)
+- Form validation (required fields)
+
+#### Teacher Authentication & Registration (`teacher-auth.spec.js`)
+- Account registration with email validation
+- Login/logout workflows
+- Error handling for duplicate usernames
+- Invalid registration token detection
+- Authentication error messages (wrong password)
+
+#### Teacher Task Set Management (`teacher-tasklist.spec.js`)
+- Create new task set
+- Add tasks to task set
+- Share task set with other teachers
+
+#### Teacher Statistics Viewing (`teacher-statistics.spec.js`)
+- View student submissions in task set statistics
+- Monitor progress of students
+
+#### Student Authentication & Registration (`student-auth.spec.js`)
+- Registration and login from task set page
+- Invalid credential rejection
+- Enrollment to task set
+
+#### Student Features (`student-task.spec.js`)
+- Submit incorrect and correct solutions
+- View in-progress status
+
+#### Admin Features (`admin-dashboard.spec.js`)
+- Dashboard statistics overview
+- Create registration token
