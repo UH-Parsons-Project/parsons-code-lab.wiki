@@ -6,38 +6,43 @@ You can only connect to the database from the IP address or IP range specified w
 
 ## Accessing the Database via Toolbox Pod
 
-If you need direct access to the database, you can use this command to start a Pod in your namespace that will let you connect to the database using the psql-client:
+1. Log in to OpenShift
+    * Open OpenShift console (test or prod) in your browser.
+      ```bash
+      #prod
+      https://console-openshift-console.apps.ocp-prod-0.k8s.it.helsinki.fi/add/all-namespaces
+      ```
+      ```bash
+      #test
+      https://console-openshift-console.apps.ocp-test-0.k8s.it.helsinki.fi/add/all-namespaces
+      ```
+    * Click your username and select “Copy login command.”
+    * Choose the SSO login option, then click “Display Token.”
+    * Copy the oc login ... command and paste it into your terminal to log in.
+
+2. Access the Toolbox Container There are two options depending on whether the tike-toolbox pod already exists:
+
 ```bash
-# Start the toolbox pod in your namespace
-oc run tike-toolbox -n <namespace> -ti --rm --image=quay.io/tike/ubi9-toolbox:ocp-prod-0 /bin/bash
-
-# Once inside the pod, connect to production database
-psql -U <database_name> -h possu.it.helsinki.fi
-
-# Or connect to test database
-psql -U <database_name> -h possu-test.it.helsinki.fi
+# Option A: Toolbox already exists
+oc exec -it tike-toolbox -n timed-parsons -- /bin/bash
+```
+```bash
+# Option B: Toolbox does not exist, run the following command to create and access it 
+oc run tike-toolbox -n timed-parsons -ti --rm --image=quay.io/tike/ubi9-toolbox:ocp-test-0 /bin/bash
 ```
 
-Replace `<namespace>` with your actual OpenShift namespace and `<database_name>` with your database name.
-
-## Connection String Format
-
-The database connection string is in the following format:
-```
-postgres://<user>:<password>@<db-host>:5432/<database-name>?ssl=true
-```
-
-### Alternatively this might work:
-```
-psql "postgres://<user>:<password>@<db-host>:5432/<database-name>?ssl=true"
-```
-
-### Connection String Parameters
-
-When defining the connection string, consider the following points:
-
-* `<user>` is often the same as `<database-name>`. The correct value is usually mentioned in the confirmation email you receive when ordering the database.
-* `<database-name>` is the name you requested for your database during the order process.
-* `<db-host>` is **possu.it.helsinki.fi** in production and **possu-test.it.helsinki.fi** in the test environment.
-* The database listens on port **5432**.
-* The database connection requires an SSL connection, so the parameter `ssl=true` must be included in the connection string.
+3. Connect to the Database
+    * Once inside the bash shell, go to OpenShift → Workloads → Secrets.
+    * Open database-credentials and copy the value of DATABASE_URL.
+    * Paste the URL into a text editor so you can modify it.
+    * Ensure the format matches the following example (add psql, add quotes, edit the first part so it's postgres, edit ssl-> sslmode):  
+    ```bash
+    #exanple
+    psql "postgres://...?sslmode=require"
+    ```
+    * Make sure that you are using Straight quotes (normal quotes)
+    * Paste the final command into the terminal to connect to the database.
+4. Exit
+    * To exit the database: \q 
+    * To exit the bash shell: exit
+ 
