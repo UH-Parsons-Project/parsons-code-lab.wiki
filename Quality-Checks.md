@@ -46,9 +46,8 @@ Areas verified:
 - All interactive elements (buttons, links, inputs, dropdowns) reachable via `Tab`
 - Logical and predictable tab order throughout the page
 - Focus indicator visible on all focused elements
-- Modal dialogs trap focus correctly and return focus on close
 - Forms submittable via `Enter`
-- No keyboard traps (user can always `Tab` or `Escape` out)
+- No keyboard traps (user can always `Tab` or `Escape` out, even when typing code)
 
 **Known limitation:** Code blocks in the task view (and teacher side preview and create) are not movable by keyboard. Drag-to-move is mouse-only. This was reviewed and deemed not necessary compared to its implementation difficulty. 
 
