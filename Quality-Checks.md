@@ -1,6 +1,8 @@
 > **Checked at release:** `0.1.24`  
 
 ## Security Check
+The security audit was performed mainly by an AI assistant (Claude Opus 4.8, Anthropic) which was given full read access to the project codebase and conducted a comprehensive review. This included static analysis of the source code, inspection of API endpoint definitions, authentication and authorization logic, environment variable handling, and database query patterns.
+
 Areas covered in the review:
 
 - **CORS** — no longer wildcard; explicit origins per environment via `ALLOWED_ORIGINS` env var
