@@ -16,11 +16,13 @@ A software engineering project by students from the University of Helsinki
 - [Setup & Installation](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Setup)
 - [Admin and Token Usage](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Admin-and-Token)
 - [Backend](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Backend)
+- [Database Migration](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Database-Migrations-(Alembic))
 - [Database Instructions](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Database-instructions)
 - [Database Tables](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Database-tables)
 - [Deployment to OpenShift](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Deployment-to-OpenShift)
 - [Tests](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Tests)
 - [Screenshots](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Screenshots)
+- [Quality Checks](https://github.com/UH-Parsons-Project/parsons-code-lab/wiki/Quality-Checks)
 
 ---
 
