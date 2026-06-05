@@ -1,0 +1,41 @@
+## Julia Roukala
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| yht   | | | 
+
+## Sebastian Olander
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| yht   | | | 
+
+## Boris Versonnen
+| päivä | aika  | mitä tein |
+| :---- | :---- | :-------- |
+| 19.5  | 2:00  | Pienet korjaukset siellä sun täällä ja aloitettu box plot |
+| 20.5  | 2:45  | Box plot |
+| 21.5  | 1:40  | Box plot viimestely ja korjaus |
+| 22.5  | 2:45  | Box plot korjauksia ja parannuksia, teacher error message korjattu |
+| 23.5  | 1:15  | Demo tehtävä |
+| 24.5  | 4:30  | Task muokkaus ja poista, tehtävälistan poisto ja tehtävälistan tehtävien deactivointi |
+| 26.5  | 4:00  | Testit edellisiin + scriptin korjaus + security preview |
+| 27.5  | 3:00  | Saavutettavuutta |
+| 28.5  | 2:00  | Saavutettavuutta |
+| 29.5  | 2:30  | Alembic korjaus, development flagit, custom error viestit näkyviin, responsiivisuutta |
+| 30.5  | 1:30  | Näppäimistö saavutettavuus |
+| 3.6   | 1:20  | Dokumentaatiota ja release |
+| yht | 29:15 | |
+
+## Vili Mähönen
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| yht   | | | 
+
+## Victoria Khoreva
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| yht   | | | 
+
+## Santeri Silvennoinen
+| päivä | aika | mitä tein  |
+| :----:|:-----| :-----|
+| yht   | | | 
