@@ -24,7 +24,7 @@
 | 30.5  | 1:30  | Näppäimistö saavutettavuus |
 | 3.6   | 1:20  | Dokumentaatiota ja release |
 | 5.6   | 1:30  | Työaikakirjanpito, alembic ja nappi korjaus, aloitettu heatmap |
-| yht | 29:15 | |
+| yht | ---| |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
