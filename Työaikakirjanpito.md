@@ -23,6 +23,7 @@
 | 29.5  | 2:30  | Alembic korjaus, development flagit, custom error viestit näkyviin, responsiivisuutta |
 | 30.5  | 1:30  | Näppäimistö saavutettavuus |
 | 3.6   | 1:20  | Dokumentaatiota ja release |
+| 5.6   | 1:30  | Työaikakirjanpito, alembic ja nappi korjaus, aloitettu heatmap |
 | yht | 29:15 | |
 
 ## Vili Mähönen
