@@ -40,8 +40,8 @@
 | 26.5. | 1:00 | Instructions-näkymän päivitys valmiiksi. |
 | 30.5. | 0:30 | Dokumentaation lukeminen + päivittäminen. |
 | 03.6. | 1:00 | Palaveri. |
-| 09.6. | 1:00 | Kotisivun tekstien tyylittely. |
-| yht   | 5:10 | | 
+| 09.6. | 1:15 | Kotisivun tekstien tyylittely + Full Stack projektin ohjedokumentin lukeminen. |
+| yht   | 5:25 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
