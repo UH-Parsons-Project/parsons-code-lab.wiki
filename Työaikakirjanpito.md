@@ -35,7 +35,12 @@
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
 | :----:|:-----| :-----|
-| yht   | | | 
+| 21.5. | 1:30 | Instructions-näkymän muokkaus tietoturvallisemmaksi + marginien lisäys sivun reunoille. |
+| 24.5. | 0:10 | Pull requestien tarkastelu. |
+| 26.5. | 1:00 | Instructions-näkymän päivitys valmiiksi. |
+| 30.5. | 0:30 | Dokumentaation lukeminen + päivittäminen. |
+| 03.6. | 1:00 | Palaveri. |
+| yht   | 4:10 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
