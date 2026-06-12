@@ -42,6 +42,7 @@
 | 03.6. | 1:00 | Palaveri. |
 | 09.6. | 1:15 | Kotisivun tekstien tyylittely + Full Stack projektin ohjedokumentin lukeminen. |
 | 11.6. | 0:10 | Kotisivun tyylittely valmiiksi. |
+| 12.6. | 0:20 | Pull requestien tarkastelu + merge, mietitty salasanan palautusfeaturea. |
 | yht   | 5:35 | | 
 
 ## Santeri Silvennoinen
