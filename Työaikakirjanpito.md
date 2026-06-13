@@ -43,7 +43,8 @@
 | 09.6. | 1:15 | Kotisivun tekstien tyylittely + Full Stack projektin ohjedokumentin lukeminen. |
 | 11.6. | 0:10 | Kotisivun tyylittely valmiiksi. |
 | 12.6. | 0:20 | Pull requestien tarkastelu + merge, mietitty salasanan palautusfeaturea. |
-| yht   | 5:55 | | 
+| 13.6. | 0:10 | Pate-repositorion tutkimista. |
+| yht   | 6:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
