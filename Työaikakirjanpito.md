@@ -44,7 +44,8 @@
 | 11.6. | 0:10 | Kotisivun tyylittely valmiiksi. |
 | 12.6. | 0:20 | Pull requestien tarkastelu + merge, mietitty salasanan palautusfeaturea. |
 | 13.6. | 0:10 | Pate-repositorion tutkimista. |
-| yht   | 6:05 | | 
+| 15.6. | 0:20 | Pate-repositorion tutkimista. |
+| yht   | 6:25 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
