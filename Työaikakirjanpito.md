@@ -45,7 +45,8 @@
 | 12.6. | 0:20 | Pull requestien tarkastelu + merge, mietitty salasanan palautusfeaturea. |
 | 13.6. | 0:10 | Pate-repositorion tutkimista. |
 | 15.6. | 0:20 | Pate-repositorion tutkimista. |
-| yht   | 6:25 | | 
+| 16.6. | 0:40 | Aloitettu salasanan palautusfeaturen toteuttamista. |
+| yht   | 7:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
