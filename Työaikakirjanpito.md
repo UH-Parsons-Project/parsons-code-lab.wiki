@@ -26,6 +26,7 @@
 | 5.6   | 1:30  | Työaikakirjanpito, alembic ja nappi korjaus, aloitettu heatmap |
 | 7.6 | 2:30 | Heatmap loppuun ja siihen e2e testit |
 | 24.6 | 2:00 | Korjattu piilotetun tehtävän opiskelija puolta |
+| 25.6 | 3:30 | Muokattu URL uniikiksi ja tehtävälistan sulkeutumis ominaisuus |
 | yht | ---| |
 
 ## Vili Mähönen
