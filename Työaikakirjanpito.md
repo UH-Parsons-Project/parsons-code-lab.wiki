@@ -28,6 +28,7 @@
 | 24.6 | 2:00 | Korjattu piilotetun tehtävän opiskelija puolta |
 | 25.6 | 3:30 | Muokattu URL uniikiksi ja tehtävälistan sulkeutumis ominaisuus |
 | 27.6 | 1:30 | Create task nappien siirto ja ohje, admin all tasks korjaus |
+| 29.6 | 0:30 | PR konflikteja korjattu |
 
 | yht | ---| |
 
