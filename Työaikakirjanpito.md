@@ -29,6 +29,7 @@
 | 25.6 | 3:30 | Muokattu URL uniikiksi ja tehtävälistan sulkeutumis ominaisuus |
 | 27.6 | 1:30 | Create task nappien siirto ja ohje, admin all tasks korjaus |
 | 29.6 | 0:30 | PR konflikteja korjattu |
+| 1.7 | 3:30 | Palikoiden siirtoa korjattu, tekstikenttää korjattu ja tutkittu GDPR asiaa |
 
 | yht | ---| |
 
