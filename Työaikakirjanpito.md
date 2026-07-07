@@ -36,6 +36,12 @@
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
 | :----:|:-----| :-----|
+| 20.5. | 1:00 | db dokumentaation päivittäminen. |
+| 22.5. | 1:30 | it tuki lauralle. |
+| 26.5. | 2:00 | tokenin vanhentuminen, tekijä+nimi uniikiksi. |
+| 28.5. | 3:00 | opettajana voin exportata tehtäväpaketin datan csv tiedostona. |
+| 3.6.  | 1:00 | asiakastapaaminen. |
+| 4.6.  | 2:00 | Pull requestin läpikäynti, csv exportin muokkausta. |
 | yht   | | | 
 
 ## Victoria Khoreva
