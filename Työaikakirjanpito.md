@@ -31,6 +31,8 @@
 | 29.6 | 0:30 | PR konflikteja korjattu |
 | 1.7 | 3:30 | Palikoiden siirtoa korjattu, tekstikenttää korjattu ja tutkittu GDPR asiaa |
 | 7.7 | 2:30 | Tuotanto tietokantaa siistitty ja tehtävin omistajuus vaihettu |
+| 8.7 | 4:30 | Automaattinen tieokannan varmuuskopiointi, piilotettu yliesimmät virheet global statistiikasta, aloitettu salasanan palautusta |
+
 
 | yht | ---| |
 
