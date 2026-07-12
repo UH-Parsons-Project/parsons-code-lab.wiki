@@ -32,7 +32,12 @@
 | 1.7 | 3:30 | Palikoiden siirtoa korjattu, tekstikenttää korjattu ja tutkittu GDPR asiaa |
 | 7.7 | 2:30 | Tuotanto tietokantaa siistitty ja tehtävin omistajuus vaihettu |
 | 8.7 | 4:30 | Automaattinen tieokannan varmuuskopiointi, piilotettu yliesimmät virheet global statistiikasta, aloitettu salasanan palautusta |
+| 9.7 | 4:00 | GDPR kurssin opiskelua jotta sovelluksesta saadaan GDPR sääntöjen mukainen + yksityisyyseloste ja muut (muutaman päivän tunnit yhteensä, videot ja aineistot) |
 | 9.7 | 5:45 | Tietokannan varmuuskopioinnin tarkistus ja korjaus, paljon pieniä UI päivityksiä, GDPR tarkistuksia ja privacy policy + data retention policy |
+| 10.7 | 1:45 | Privacy policy, data retention policy ja contact lisätty footeriin.  |
+| 11.7 | 2:00 | Korjattu footer ja mahdollisuus poistaa opiskelija  |
+| 12.7 | 4:45 | Testien korjaus, adminin UI hiontaa, adminille mahdollisuus poistaa käyttäjän kaikki data|
+
 
 
 
