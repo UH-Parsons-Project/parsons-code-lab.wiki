@@ -6,3 +6,15 @@ Admins manage teacher registration through tokens. In the admin view, a token ca
 All active tokens are listed in the admin page by their ID and can be deleted at any time.
 
 > Note: All tokens create standard (non-admin) accounts. There is no way to register an admin account directly through this flow.
+
+## All task sets
+Admins have access to all task sets created on the website. They get full access to all data the owning teacher has, all students and their submittions. 
+
+## All users
+Admins have access to all users on the page. They have the right to delete any student or teacher account, but not admin accounts or their own. 
+
+## Deleting a student
+Deleting a student fully deletes all data related to the students. This includes but is not limited to: username, email, password, activity timestamps, enrollments, task submitions, move history, time spent on tasks. This also removes all their attempt data from global statistics.
+
+## Deleting a teacher
+Deleting a teacher deletes all private data of the teacher. This includes but is not limited to: username, email, passoword, activity timestamps and private tasks. All public tasks and task sets change ownership to a user made for deleted accounts. Public tasks stay fully accessibe for everybody, their creator ID just changes. Task sets are automatically closed and their URL is deleted. Private tasks in task sets are removed. All other task set data is kept. This allows admins to look at any students and submition in the task set. This also allows the global statistics to not be affected by deleted teacher users. 
