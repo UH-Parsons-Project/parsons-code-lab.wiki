@@ -37,11 +37,8 @@
 | 10.7 | 1:45 | Privacy policy, data retention policy ja contact lisätty footeriin.  |
 | 11.7 | 2:00 | Korjattu footer ja mahdollisuus poistaa opiskelija  |
 | 12.7 | 4:45 | Testien korjaus, adminin UI hiontaa, adminille mahdollisuus poistaa käyttäjän kaikki data|
-
-
-
-
-| yht | ---| |
+| 13.7 | 2:15 | Opettajan julkinen data poistuessa säilyy, useita bugeja, poisto varmistus |
+| yht | ---|-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
