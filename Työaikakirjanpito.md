@@ -49,7 +49,7 @@
 | 28.5. | 3:00 | opettajana voin exportata tehtäväpaketin datan csv tiedostona. |
 | 3.6.  | 1:00 | asiakastapaaminen. |
 | 4.6.  | 2:00 | Pull requestin läpikäynti, csv exportin muokkausta. |
-| 14.7. | 1:30 | CSV exporttaus kuntoon. |
+| 14.7. | 2:30 | CSV exporttaus kuntoon. |
 | yht   | | | 
 
 ## Victoria Khoreva
