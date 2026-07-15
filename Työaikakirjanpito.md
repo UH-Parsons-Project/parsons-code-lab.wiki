@@ -39,6 +39,8 @@
 | 12.7 | 4:45 | Testien korjaus, adminin UI hiontaa, adminille mahdollisuus poistaa käyttäjän kaikki data|
 | 13.7 | 4:15 | Opettajan julkinen data poistuessa säilyy, useita bugeja, poisto varmistus. Profiilin edit sivu opiskelijalle ja creat-task-editor palikoiden ID bugi korjattu |
 | 14.7 | 5:00 | Opettajan profiili sivu, pohdittu admin sivujen toimivuutta, varoitus tehtävän julkisuudesta, absoluuttiset arvot kaikkiin statistiikkoihin |
+| 15.7 | 3:15 | Make admin nappi, sivu missä admin näkee opettajan tehtäväpaketit ja tehtävät, interaktiiviset ohjeet aloitettu |
+
 | yht | ---|-- |
 
 ## Vili Mähönen
