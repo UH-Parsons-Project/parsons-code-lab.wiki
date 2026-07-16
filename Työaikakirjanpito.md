@@ -53,6 +53,7 @@
 | 3.6.  | 1:00 | asiakastapaaminen. |
 | 4.6.  | 2:00 | Pull requestin läpikäynti, csv exportin muokkausta. |
 | 14.7. | 2:30 | CSV exporttaus kuntoon. |
+| 16.7. | 4:00 | Pull requestien läpikäynti, oppilaan profiiliin omat task setit näkyviin. |
 | yht   | | | 
 
 ## Victoria Khoreva
