@@ -40,7 +40,7 @@
 | 13.7 | 4:15 | Opettajan julkinen data poistuessa säilyy, useita bugeja, poisto varmistus. Profiilin edit sivu opiskelijalle ja creat-task-editor palikoiden ID bugi korjattu |
 | 14.7 | 5:00 | Opettajan profiili sivu, pohdittu admin sivujen toimivuutta, varoitus tehtävän julkisuudesta, absoluuttiset arvot kaikkiin statistiikkoihin |
 | 15.7 | 3:15 | Make admin nappi, sivu missä admin näkee opettajan tehtäväpaketit ja tehtävät, interaktiiviset ohjeet aloitettu |
-| 18.7 | 4:45 | Sivu missä admin näkee oppilaan tiedot, interaktiiviset ohjeet jatkettu, käyty pr ja uudet tiketit läpi, koko wiki käyty läpi ja korjattu |
+| 18.7 | 5:30 | Sivu missä admin näkee oppilaan tiedot, interaktiiviset ohjeet opettajalle valmiit, käyty pr ja uudet tiketit läpi, koko wiki käyty läpi ja korjattu |
 
 
 | yht | ---|-- |
