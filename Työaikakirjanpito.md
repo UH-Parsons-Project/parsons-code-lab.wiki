@@ -41,6 +41,9 @@
 | 14.7 | 5:00 | Opettajan profiili sivu, pohdittu admin sivujen toimivuutta, varoitus tehtävän julkisuudesta, absoluuttiset arvot kaikkiin statistiikkoihin |
 | 15.7 | 3:15 | Make admin nappi, sivu missä admin näkee opettajan tehtäväpaketit ja tehtävät, interaktiiviset ohjeet aloitettu |
 | 18.7 | 5:30 | Sivu missä admin näkee oppilaan tiedot, interaktiiviset ohjeet opettajalle valmiit, käyty pr ja uudet tiketit läpi, koko wiki käyty läpi ja korjattu |
+| 19.7 | 3:00 | Uusi sivu missä tehtävän tarkemmat tiedot |
+| 21.7 | 4:45 | Asiakastapaaminen, ohjelman läpikäynti bugeja varten, edit tehtävä korjaus, task-set-overview sivun statistiikka korjaus ja lähä e2e testejä lisää|
+
 
 
 | yht | ---|-- |
