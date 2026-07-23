@@ -43,7 +43,7 @@
 | 18.7 | 5:30 | Sivu missä admin näkee oppilaan tiedot, interaktiiviset ohjeet opettajalle valmiit, käyty pr ja uudet tiketit läpi, koko wiki käyty läpi ja korjattu |
 | 19.7 | 3:00 | Uusi sivu missä tehtävän tarkemmat tiedot |
 | 21.7 | 4:45 | Asiakastapaaminen, ohjelman läpikäynti bugeja varten, edit tehtävä korjaus, task-set-overview sivun statistiikka korjaus ja lähä e2e testejä lisää|
-
+| 23.7 | 3:15 | Preview All tasks sivulle, paljon UI päivityksiä|
 
 
 | yht | ---|-- |
