@@ -60,6 +60,7 @@
 | 14.7. | 2:30 | CSV exporttaus kuntoon. |
 | 16.7. | 4:00 | Pull requestien läpikäynti, oppilaan profiiliin omat task setit näkyviin. |
 | 22.7. | 3:00 | Pull requestien läpikäynti, CSV-exporttauksen viilaukset laitettu kuntoon. |
+| 24.7. | 1:00 | Oppilas voi navigoida profiilistaan vanhoihin task setteihin. |
 | yht   | | | 
 
 ## Victoria Khoreva
