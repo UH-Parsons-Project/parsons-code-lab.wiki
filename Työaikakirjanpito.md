@@ -46,8 +46,7 @@
 | 23.7 | 3:15 | Preview All tasks sivulle, paljon UI päivityksiä|
 | 24.7 | 3:00 | task-set-overview sivulle heatmap ja sen uudelleen suunnittelu|
 | 25.7 | 2:45 | Pieniä muutoksia ja bugi korjauksia + ja muutettu create task set preview toiminnallisuus jotta näyttää kaikki tiedot|
-
-| yht | ---|-- |
+| yht | -- |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
