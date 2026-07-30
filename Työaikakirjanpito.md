@@ -80,7 +80,8 @@
 | 13.6. | 0:10 | Pate-repositorion tutkimista. |
 | 15.6. | 0:20 | Pate-repositorion tutkimista. |
 | 16.6. | 0:40 | Aloitettu salasanan palautusfeaturen toteuttamista. |
-| yht   | 7:05 | | 
+| 30.7. | 0:20 | Katsottu ja mergetty pull request. |
+| yht   | 7:25 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
