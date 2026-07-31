@@ -81,7 +81,8 @@
 | 15.6. | 0:20 | Pate-repositorion tutkimista. |
 | 16.6. | 0:40 | Aloitettu salasanan palautusfeaturen toteuttamista. |
 | 30.7. | 0:20 | Katsottu ja mergetty pull request. |
-| yht   | 7:25 | | 
+| 31.7. | 1:20 | Yritys ymmärtää, minkä takia ohjedemo näkyy vain opettajilla. |
+| yht   | 8:45 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
