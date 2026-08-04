@@ -47,6 +47,7 @@
 | 24.7 | 3:00 | task-set-overview sivulle heatmap ja sen uudelleen suunnittelu|
 | 25.7 | 3:45 | Pieniä muutoksia ja bugi korjauksia + ja muutettu create task set preview toiminnallisuus jotta näyttää kaikki tiedot, aloitettu opiskelija tour|
 | 3.8 | 4:45 | Boxplot info teksti siirretty ja sivulla korjattu pikku hommia. create-task ja create-task-editor on muutettu samaan tyyliin kuin muu sivu ja järjestelty paremmin|
+| 4.8 | 3:30 | Palikoiden siirtojen korjaus, useita bugeja korjattu, tuotanto tietokanta duplikaatin poisto|
 | yht | -- |-- |
 
 ## Vili Mähönen
