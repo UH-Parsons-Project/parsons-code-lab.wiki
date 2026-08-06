@@ -65,6 +65,7 @@
 | 24.7. | 1:00 | Oppilas voi navigoida profiilistaan vanhoihin task setteihin. |
 | 27.7. | 4:00 | Pr läpikäynti, oppilas pääsee tarkastelemaan vanhoja task settejä mutta pop up boxi ilmestyy jos nykyinen task set on kesken, hy-loginin selvittelyä |
 | 28.7. | 1:00 | Välimuistittamiseen tutustumista |
+| 31.7. | 3:00 | Opettajana voin asettaa tehtävälle type tägin, välimuistittamiseen tutustumista |
 | yht   | | | 
 
 ## Victoria Khoreva
