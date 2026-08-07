@@ -68,6 +68,7 @@
 | 27.7. | 4:00 | Pr läpikäynti, oppilas pääsee tarkastelemaan vanhoja task settejä mutta pop up boxi ilmestyy jos nykyinen task set on kesken, hy-loginin selvittelyä |
 | 28.7. | 1:00 | Välimuistittamiseen tutustumista |
 | 31.7. | 3:00 | Opettajana voin asettaa tehtävälle type tägin, välimuistittamiseen tutustumista |
+| 6.8.  | 4:30 | Tägi ominaisuudelle korjauksia, muita bugi fixejä |
 | yht   | | | 
 
 ## Victoria Khoreva
