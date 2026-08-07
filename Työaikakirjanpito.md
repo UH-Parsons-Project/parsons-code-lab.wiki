@@ -69,6 +69,7 @@
 | 28.7. | 1:00 | Välimuistittamiseen tutustumista |
 | 31.7. | 3:00 | Opettajana voin asettaa tehtävälle type tägin, välimuistittamiseen tutustumista |
 | 6.8.  | 4:30 | Tägi ominaisuudelle korjauksia, muita bugi fixejä |
+[ 7.8.  | 5:00 | Tehtävätyypin asettaminen valmiiksi ja sitä voi myös myöhemmin muokata. Bugi fixejä. |
 | yht   | | | 
 
 ## Victoria Khoreva
