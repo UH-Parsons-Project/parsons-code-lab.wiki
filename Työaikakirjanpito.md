@@ -50,6 +50,7 @@
 | 4.8 | 3:30 | Palikoiden siirtojen korjaus, useita bugeja korjattu, tuotanto tietokanta duplikaatin poisto|
 | 5.8 | 4:00 | Admin oikeuksien korjaus, kaikki sivujen tyylit käyty läpi ja päivitetty|
 | 6.8 | 2:00 | Merge sekasorto ratkottu, sivujen titlet laitettu samanlaiseen muotoon ja päivitetty|
+| 7.8 | 6:15 | API kutsujen refaktorointi, dependabot varotukset ratkottu, tehtävä- ja paketti-luonnin ui päivitetty, akatilastonäkymän opiskelijalista laitettu 3 skrollattavaks, pääsyoikeudet ja muut security,logout nappien siirto ja cancel nappien tyylit |
 | yht | -- |-- |
 
 ## Vili Mähönen
