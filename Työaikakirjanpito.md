@@ -73,7 +73,8 @@
 | 6.8.  | 4:30 | Tägi ominaisuudelle korjauksia, muita bugi fixejä |
 | 7.8.  | 5:00 | Tehtävätyypin asettaminen valmiiksi ja sitä voi myös myöhemmin muokata. Bugi fixejä. |
 | 8.8.  | 2:30 | CSV tiedostoon tyypin lisääminen, pieniä nimi korjauksia softaan |
-| 9.8.  | 5:30 | CSV exporttiiin lisätty tägi ja Faded. Bugien selvittelyä. Pull requestien läpikäyntiä |
+| 9.8.  | 8:00 | CSV exporttiiin lisätty tägi ja Faded. Isojen bugien selvittelyä. Pull requestien läpikäyntiä |
+| 10.8. | 2:20 | Task editorin isot bugit kuntoon |
 | yht   | | | 
 
 ## Victoria Khoreva
