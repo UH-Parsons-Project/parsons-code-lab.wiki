@@ -52,7 +52,7 @@
 | 6.8 | 2:00 | Merge sekasorto ratkottu, sivujen titlet laitettu samanlaiseen muotoon ja päivitetty|
 | 7.8 | 6:15 | API kutsujen refaktorointi, dependabot varotukset ratkottu, tehtävä- ja paketti-luonnin ui päivitetty, akatilastonäkymän opiskelijalista laitettu 3 skrollattavaks, pääsyoikeudet ja muut security,logout nappien siirto ja cancel nappien tyylit |
 | 8.8 | 4:00 | Koko sivun refaktorointia |
-| 8.8 | 2:00 | Lisää refaktorointia |
+| 9.8 | 2:00 | Lisää refaktorointia |
 | yht | -- |-- |
 
 ## Vili Mähönen
