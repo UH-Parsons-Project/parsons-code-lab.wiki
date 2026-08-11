@@ -94,7 +94,8 @@
 | 16.6. | 0:40 | Aloitettu salasanan palautusfeaturen toteuttamista. |
 | 30.7. | 0:20 | Katsottu ja mergetty pull request. |
 | 31.7. | 1:20 | Yritys ymmärtää, minkä takia ohjedemo näkyy vain opettajilla. |
-| yht   | 8:45 | | 
+| 11.8. | 2:00 | Ohjesivun päivittäminen. |
+| yht   | 10:45 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
