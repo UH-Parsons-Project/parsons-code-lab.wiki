@@ -76,6 +76,7 @@
 | 8.8.  | 2:30 | CSV tiedostoon tyypin lisääminen, pieniä nimi korjauksia softaan |
 | 9.8.  | 8:00 | CSV exporttiiin lisätty tägi ja Faded. Isojen bugien selvittelyä. Pull requestien läpikäyntiä |
 | 10.8. | 6:20 | Task editorin isot bugit kuntoon oppilaan ja opettajan puolella, ison refactor-pr:n läpikäynti, merge conflictin selvittelyä|
+| 11.8. | 1:00 | Merge conflictien selvittelyä |
 | yht   | | | 
 
 ## Victoria Khoreva
