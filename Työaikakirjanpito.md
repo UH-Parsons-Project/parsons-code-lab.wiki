@@ -53,6 +53,7 @@
 | 7.8 | 6:15 | API kutsujen refaktorointi, dependabot varotukset ratkottu, tehtävä- ja paketti-luonnin ui päivitetty, akatilastonäkymän opiskelijalista laitettu 3 skrollattavaks, pääsyoikeudet ja muut security,logout nappien siirto ja cancel nappien tyylit |
 | 8.8 | 4:00 | Koko sivun refaktorointia |
 | 9.8 | 2:00 | Lisää refaktorointia |
+| 11.8 | 5:00 | OpenShift korjaus, merge helevettiä, tehtävän lisäys ominaisuus tehtäväpakettiin |
 | yht | -- |-- |
 
 ## Vili Mähönen
