@@ -54,6 +54,7 @@
 | 8.8 | 4:00 | Koko sivun refaktorointia |
 | 9.8 | 2:00 | Lisää refaktorointia |
 | 11.8 | 5:00 | OpenShift korjaus, merge helevettiä, tehtävän lisäys ominaisuus tehtäväpakettiin |
+| 12.8 | 3:45 | Opiskelija tehtävän URL korjattu, e2e testejä edit task set, löydetty ja korjattu bugeja ja lisätty problem statement example osan |
 | yht | -- |-- |
 
 ## Vili Mähönen
