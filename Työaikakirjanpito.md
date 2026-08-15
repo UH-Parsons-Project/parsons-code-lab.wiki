@@ -81,6 +81,8 @@
 | 9.8.  | 8:00 | CSV exporttiiin lisätty tägi ja Faded. Isojen bugien selvittelyä. Pull requestien läpikäyntiä |
 | 10.8. | 6:20 | Task editorin isot bugit kuntoon oppilaan ja opettajan puolella, ison refactor-pr:n läpikäynti, merge conflictin selvittelyä|
 | 11.8. | 1:00 | Merge conflictien selvittelyä |
+| 12.8. | 1:00 | HY loginin valmistelua |
+| 13.8. | 3:00 | HY loginin valmistelua/sertifikaatin luonti |
 | yht   | | | 
 
 ## Victoria Khoreva
