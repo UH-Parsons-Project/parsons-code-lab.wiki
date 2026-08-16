@@ -84,7 +84,7 @@
 | 11.8. | 1:00 | Merge conflictien selvittelyä |
 | 12.8. | 1:00 | HY loginin valmistelua |
 | 13.8. | 3:00 | HY loginin valmistelua/sertifikaatin luonti |
-| 16.8. | 2:30 | Pull requestin läpikäyntiä |
+| 16.8. | 2:30 | Pull requestien läpikäyntiä |
 | yht   | | | 
 
 ## Victoria Khoreva
