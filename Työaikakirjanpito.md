@@ -57,6 +57,7 @@
 | 12.8 | 3:45 | Opiskelija tehtävän URL korjattu, e2e testejä edit task set, löydetty ja korjattu bugeja ja lisätty problem statement example osan |
 | 13.8 | 1:30 | Bugien korjaamista: global-statistics, teacher-dashboard ja student-attempts sivuilla |
 | 14.8 | 3:00 | Admin voi resetoida salasanan, voi luoda print tai order tehtäviä nyt myös |
+| 16.8 | 1:45 | e2e testit pörimään myös deploy prod, active badge korvattu last active, next task nappi siirretty viereen, tarkistettu buildx riippuvuus |
 | yht | -- |-- |
 
 ## Vili Mähönen
