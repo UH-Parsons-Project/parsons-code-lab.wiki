@@ -81,7 +81,7 @@
 | 14.8 | 3:00 | Admin voi resetoida salasanan, voi luoda print tai order tehtäviä nyt myös |
 | 16.8 | 1:45 | e2e testit pörimään myös deploy prod, active badge korvattu last active, next task nappi siirretty viereen, tarkistettu buildx riippuvuus |
 | 17.8 | 4:00 | Next task nappi bugikorjaus, uuden tehtävätyypin ui viilauksia ja username non-unique asettaminen |
-| yht | -- |-- |
+| yht | 150:45 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
