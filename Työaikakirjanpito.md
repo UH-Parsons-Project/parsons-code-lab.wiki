@@ -1,7 +1,29 @@
 ## Julia Roukala
-| päivä | aika | mitä tein  |
-| :----:|:-----| :-----|
-| yht   | | | 
+| päivä | aika | mitä tein |
+| :----: | :---- | :-------- |
+| 18.5. | 1:00 | Asiakastapaaminen |
+| 27.5. | 5:00 | Taskien julkisuus-/yksityisyysominaisuuden toteuttaminen backendissä ja käyttöliittymässä sekä admin- ja teacher-käyttäjien katseluoikeuksien määrittely. |
+| 29.5. | 5:00 | Yksityisten tehtävien näkyvyys- ja käyttöoikeuksien jatkokehitys, luvattoman pääsyn 404-käsittely sekä tehtävälistan testien päivittäminen. |
+| 2.6. | 0:30 | Task privacy -branchin päivittäminen uusimpaan main-versioon ja muutosten yhteensovittaminen. |
+| 3.6. | 3:00 | Asiakastapaaminen ja Yksityisten tehtävien käyttöoikeuksien kehittäminen siten, että katseluoikeuden saanut opettaja voi avata tehtävän statistiikan. |
+| 4.6. | 3:00 | Task privacy -ominaisuuden käyttöliittymän ja käyttöoikeuskäsittelyn korjaukset: checkboxit, create task -tekstit sekä luvattoman sivun 404-näkymä. |
+| 8.6. | 3:30 | Yksityisten tehtävien näkyvyyden E2E-testien toteuttaminen ja branchin päivittäminen uusimmilla muutoksilla. |
+| 9.6. | 5:00 | Task privacy -ominaisuuden testaus ja virheiden korjaaminen |
+| 10.6. | 1:30 | Task privacy -ominaisuuden viimeistely, pull requestin tekeminen sekä muutosten tarkastelu. |
+| 15.6. | 1:00 | Cancel task -ominaisuuden työn aloittaminen |
+| 16.6. | 4:00 | Asiakastapaaminen ja Cancel-painikkeiden toteuttaminen taskin luontiin ja editoriin sekä painikkeiden layoutin korjaaminen ja ominaisuuden viimeistely. |
+| 25.6. | 2:30 | Private-tagien ja yksityisten tehtävien visuaalisten merkintöjen toteuttamisen aloittaminen eri näkymiin. |
+| 26.6. | 3:00 | Private-tagien toteutuksen jatkaminen erityisesti task statistics -näkymään sekä toiminnallisuuden viimeistely pull requestia varten. |
+| 29.6. | 0:45 | Projektin pull requestien ja muutosten tarkastelu ja mergeäminen. |
+| 30.6. | 0:20 | Pull requestin tarkastelu ja merge. |
+| 5.7. | 2:00 | Accessibility-sivun suunnittelu ja toteutusta|
+| 14.7. | 1:45 | Asiakastapaaminen ja Pull requestien tarkastelu ja mergeäminen |
+| 15.7. | 0:40 | Projektin pull requestien tarkastelu ja mergeäminen |
+| 12.8. | 1:15 | Task detail -sivun tagien ja badgejen sijoittelumuutoksen aloittaminen. |
+| 13.8. | 1:00 | Task detail -sivun badgejen siirtäminen tehtävän otsikon alle ja muutoksen testaaminen. |
+| 14.8. | 2:00 | Task-tagien sijoittelun parantaminen global statistics -näkymässä sekä tagien ja näkyvyysbadgejen ulkoasun yhtenäistäminen task list- ja task detail -näkymien välillä. |
+| 18.8. | 3:20 | Task type -tagien hallintaan tarkoitetun admin-toiminnallisuuden toteuttamisen aloittaminen. |
+| yht | 51:05 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
