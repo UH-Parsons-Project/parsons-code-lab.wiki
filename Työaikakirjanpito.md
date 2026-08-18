@@ -82,7 +82,8 @@
 | 16.8 | 1:45 | e2e testit pörimään myös deploy prod, active badge korvattu last active, next task nappi siirretty viereen, tarkistettu buildx riippuvuus |
 | 17.8 | 4:00 | Next task nappi bugikorjaus, uuden tehtävätyypin ui viilauksia ja username non-unique asettaminen |
 | 18.8 | 3:45 | Pikku bugi fixejä, tägit hakutoiminnallisuuteen ja back nappi laitettu kaikkialle nav napin tilalle |
-| yht | 150:45 |-- |
+| 18.8 | 1:30 | Useita pikku tikettejä korjattu, mm. faded tieto, nappeja korostettu ja privacy policy esille |
+| yht | 152:15 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
