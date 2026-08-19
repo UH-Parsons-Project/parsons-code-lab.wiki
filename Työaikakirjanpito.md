@@ -23,7 +23,8 @@
 | 13.8. | 1:00 | Task detail -sivun badgejen siirtäminen tehtävän otsikon alle ja muutoksen testaaminen. |
 | 14.8. | 2:00 | Task-tagien sijoittelun parantaminen global statistics -näkymässä sekä tagien ja näkyvyysbadgejen ulkoasun yhtenäistäminen task list- ja task detail -näkymien välillä. |
 | 18.8. | 3:20 | Task type -tagien hallintaan tarkoitetun admin-toiminnallisuuden toteuttamisen aloittaminen. |
-| yht | 51:05 | |
+| 19.8 | 2:20 | Task type -tagien siirto tietokantapohjaisiksi, backend-validointi ja niille testit. |
+| yht | 53:25 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
