@@ -111,7 +111,7 @@
 | 13.8. | 3:00 | HY loginin valmistelua/sertifikaatin luonti |
 | 16.8. | 2:30 | Pull requestien läpikäyntiä |
 | 17.8. | 8:00 | Shibboleth säätöä (Linux VM setuppaaminen, metadatan luontia) |
-| 18.8. | | |
+| 18.8. | 6:00 | Shibbolethin kanssa tekeminen jatkuu |
 | yht   | | | 
 
 ## Victoria Khoreva
