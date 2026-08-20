@@ -116,7 +116,7 @@
 | 17.8. | 8:00 | Shibboleth säätöä (Linux VM setuppaaminen, metadatan luontia) |
 | 18.8. | 6:00 | Shibbolethin kanssa tekeminen jatkuu |
 | 19.8. | 3:00 | Pull requestien läpikäyntiä, HY-loginin tarvittavat tiedot SP-rekisteriin ja OpenShiftiin |
-| 20.8. | | |
+| 20.8. | 5:00 | Tietokanta migraation luonti, Secrettien päivittäminen OpenShiftiin, oppilaan tehtäväsivulla käyttämättömät blockit sekoittuvat sivun avatessa ja refreshatessa |
 | yht   | | | 
 
 ## Victoria Khoreva
