@@ -86,7 +86,8 @@
 | 18.8 | 3:45 | Pikku bugi fixejä, tägit hakutoiminnallisuuteen ja back nappi laitettu kaikkialle nav napin tilalle |
 | 18.8 | 1:30 | Useita pikku tikettejä korjattu, mm. faded tieto, nappeja korostettu ja privacy policy esille |
 | 19.8 | 4:45 | e2e testejä lisätty useita ja dockerin kanssa tapeltu ihan liikaa |
-| yht | 157:00 |-- |
+| 20.8 | 3:30 | e2e testit loppuun vihdoin vähä bugi korjauksia |
+| yht | 160:30 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
