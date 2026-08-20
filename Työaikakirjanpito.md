@@ -24,7 +24,8 @@
 | 14.8. | 2:00 | Task-tagien sijoittelun parantaminen global statistics -näkymässä sekä tagien ja näkyvyysbadgejen ulkoasun yhtenäistäminen task list- ja task detail -näkymien välillä. |
 | 18.8. | 3:20 | Task type -tagien hallintaan tarkoitetun admin-toiminnallisuuden toteuttamisen aloittaminen. |
 | 19.8 | 2:20 | Task type -tagien siirto tietokantapohjaisiksi, backend-validointi ja niille testit. |
-| yht | 53:25 | |
+| 20.8 | 2:30 | Lisätty admin-näkymään task type -tagien hallintaa ja päivitetty task editorin task type -tagien latausta backendistä|
+| yht | 55:55 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
