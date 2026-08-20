@@ -107,13 +107,15 @@
 | 7.8.  | 5:00 | Tehtävätyypin asettaminen valmiiksi ja sitä voi myös myöhemmin muokata. Bugi fixejä. |
 | 8.8.  | 2:30 | CSV tiedostoon tyypin lisääminen, pieniä nimi korjauksia softaan |
 | 9.8.  | 8:00 | CSV exporttiiin lisätty tägi ja Faded. Isojen bugien selvittelyä. Pull requestien läpikäyntiä |
-| 10.8. | 6:20 | Task editorin isot bugit kuntoon oppilaan ja opettajan puolella, ison refactor-pr:n läpikäynti, merge conflictin selvittelyä|
+| 10.8. | 6:30 | Task editorin isot bugit kuntoon oppilaan ja opettajan puolella, ison refactor-pr:n läpikäynti, merge conflictin selvittelyä|
 | 11.8. | 1:00 | Merge conflictien selvittelyä |
 | 12.8. | 1:00 | HY loginin valmistelua |
 | 13.8. | 3:00 | HY loginin valmistelua/sertifikaatin luonti |
 | 16.8. | 2:30 | Pull requestien läpikäyntiä |
 | 17.8. | 8:00 | Shibboleth säätöä (Linux VM setuppaaminen, metadatan luontia) |
 | 18.8. | 6:00 | Shibbolethin kanssa tekeminen jatkuu |
+| 19.8. | 3:00 | Pull requestien läpikäyntiä, HY-loginin tarvittavat tiedot SP-rekisteriin ja OpenShiftiin |
+| 20.8. | | |
 | yht   | | | 
 
 ## Victoria Khoreva
