@@ -88,7 +88,8 @@
 | 19.8 | 4:45 | e2e testejä lisätty useita ja dockerin kanssa tapeltu ihan liikaa |
 | 20.8 | 3:30 | e2e testit loppuun vihdoin vähä bugi korjauksia |
 | 21.8 | 2:00 | refaktoroitu /templates |
-| yht | 162:30 |-- |
+| 24.8 | 2:00 | Lisätty task set open time ja mahdollisuus kutsua funktioita print tehtävissä |
+| yht | 164:30 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
