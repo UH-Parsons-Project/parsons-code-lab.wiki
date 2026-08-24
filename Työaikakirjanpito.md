@@ -121,6 +121,7 @@
 | 19.8. | 3:00 | Pull requestien läpikäyntiä, HY-loginin tarvittavat tiedot SP-rekisteriin ja OpenShiftiin |
 | 20.8. | 5:00 | Tietokanta migraation luonti, Secrettien päivittäminen OpenShiftiin, oppilaan tehtäväsivulla käyttämättömät blockit sekoittuvat sivun avatessa ja refreshatessa |
 | 21.8. | 3:00 | Playwright testien päivittäminen, rekisteröitymisen jälkeen kirjautuminen tapahtuu automaattisesti |
+| 24.8. | | |
 | yht   | | | 
 
 ## Victoria Khoreva
