@@ -141,8 +141,8 @@
 | 30.7. | 0:20 | Katsottu ja mergetty pull request. |
 | 31.7. | 1:20 | Yritys ymmärtää, minkä takia ohjedemo näkyy vain opettajilla. |
 | 11.8. | 2:00 | Ohjesivun päivittäminen. |
-| 24.8. | 1:00 | UI-säätöä. |
-| yht   | 11:45 | | 
+| 24.8. | 1:30 | UI-säätöä. |
+| yht   | 12:15 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
