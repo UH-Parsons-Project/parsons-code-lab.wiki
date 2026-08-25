@@ -124,6 +124,7 @@
 | 20.8. | 5:00 | Tietokanta migraation luonti, Secrettien päivittäminen OpenShiftiin, oppilaan tehtäväsivulla käyttämättömät blockit sekoittuvat sivun avatessa ja refreshatessa |
 | 21.8. | 3:00 | Playwright testien päivittäminen, rekisteröitymisen jälkeen kirjautuminen tapahtuu automaattisesti |
 | 24.8. | 6:15 | Playwright testien päivittäminen, oppilaskirjautumisen tietoturva-aukon paikkaaminen, uuden csv-export ominaisuuden aloittaminen |
+| 25.8. | 6:00 | Uuden csv-export ominaisuuden tekoa, ohjetekstin päivittäminen |
 | yht   | | | 
 
 ## Victoria Khoreva
