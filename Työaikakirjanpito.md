@@ -90,7 +90,8 @@
 | 20.8 | 3:30 | e2e testit loppuun vihdoin vähä bugi korjauksia |
 | 21.8 | 2:00 | refaktoroitu /templates |
 | 24.8 | 2:00 | Lisätty task set open time ja mahdollisuus kutsua funktioita print tehtävissä |
-| yht | 164:30 |-- |
+| 25.8 | 2:30 | Nopeutettu e2e testit, korjattu task-set-overview bugit, lisätty info palikoiden shufflauksesta ja debug palikoista |
+| yht | 167:00 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
