@@ -25,7 +25,8 @@
 | 18.8. | 3:20 | Task type -tagien hallintaan tarkoitetun admin-toiminnallisuuden toteuttamisen aloittaminen. |
 | 19.8 | 2:20 | Task type -tagien siirto tietokantapohjaisiksi, backend-validointi ja niille testit. |
 | 20.8 | 2:30 | Lisätty admin-näkymään task type -tagien hallintaa ja päivitetty task editorin task type -tagien latausta backendistä|
-| yht | 55:55 | |
+| 25.8 | 4:40 | Uudistin admin task-tags näkymän käyttäjäystävällisemmäksi ja tein siitä informatiivisemman |
+| yht | 60:35 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
