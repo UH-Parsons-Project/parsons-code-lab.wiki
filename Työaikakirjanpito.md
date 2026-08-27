@@ -125,6 +125,8 @@
 | 21.8. | 3:00 | Playwright testien päivittäminen, rekisteröitymisen jälkeen kirjautuminen tapahtuu automaattisesti |
 | 24.8. | 6:15 | Playwright testien päivittäminen, oppilaskirjautumisen tietoturva-aukon paikkaaminen, uuden csv-export ominaisuuden aloittaminen |
 | 25.8. | 6:00 | Uuden csv-export ominaisuuden tekoa, ohjetekstin päivittäminen |
+| 26.8. | 6:00 | Refactorointia |
+| 27.8. | 6:00 | Lisää refactorointia, bugi korjauksia |
 | yht   | | | 
 
 ## Victoria Khoreva
