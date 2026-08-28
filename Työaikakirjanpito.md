@@ -127,6 +127,7 @@
 | 25.8. | 6:00 | Uuden csv-export ominaisuuden tekoa, ohjetekstin päivittäminen |
 | 26.8. | 6:00 | Refactorointia |
 | 27.8. | 6:00 | Lisää refactorointia, bugi korjauksia |
+| 28.8. | 7:00 | HY-loginin eteenpäin vienti, pr läpikäynti, bugien korjausta, testien päivittäminen, uudet releaset |
 | yht   | | | 
 
 ## Victoria Khoreva
