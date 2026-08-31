@@ -34,25 +34,56 @@ All database access is asynchronous using **SQLAlchemy async** with **asyncpg** 
 
 ```
 backend/
-├── __init__.py          # Makes backend a Python package
-├── main.py              # FastAPI app, includes routers, startup lifespan
-├── database.py          # Engine, async session factory, Base, get_db dependency
-├── models.py            # SQLAlchemy ORM models (Teacher, Parsons, TaskSet, ...)
-├── auth.py              # Teacher JWT creation and verification
-├── student_auth.py      # Student session management (cookie-based)
-├── config.py            # Application configuration / env flags
-├── pydantic.py          # Pydantic request/response schemas
-├── rate_limit.py        # Configures api rate limits
-├── seed.py              # Dev seeding: default teacher, task sets, exercises
-├── seed_boxplot_demo.py # Helper to insert additional test/demo statistics
-├── migrate_tasks.py     # Parses YAML/Python task files → DB records
-├── reset_db.py          # Drops and recreates schema (tests/dev)
-├── utils/               # Helper utilities
-│   ├── task.py
-│   ├── taskset.py       # Helper functions to check task set access
-│   ├── token_utils.py   # Handles teacher registration tokens
-│   └── utils.py         # Common helper algorithms/tools
-└── routes/              # API and page route routers grouped by feature
+├── __init__.py               # Makes backend a Python package
+├── main.py                   # FastAPI app, includes routers, startup lifespan
+├── database.py               # Engine, async session factory, Base declarative class, get_db dependency
+├── models.py                 # SQLAlchemy ORM models (Teacher, Student, TaskSet, Parsons, TaskAttempt, ...)
+├── pydantic.py               # Pydantic request and response validation schemas
+├── config.py                 # Application configuration and / env flags
+├── teacher_auth.py           # Teacher JWT creation, verification, password hashing, and authentication dependencies
+├── student_auth.py           # Student session management (signed rolling cookie), password hashing, auth checks
+├── saml_auth.py              # SAML 2.0 service provider configuration and authentication helpers (Haka SSO)
+├── rate_limit.py             # SlowAPI rate limiter setup and brute-force lockout tracking
+├── seed.py                   # Database seeding: default teacher, task sets, and starter tasks
+├── seed_boxplot_demo.py      # Generates simulated student attempt data for testing statistics & boxplots
+├── migrate_tasks.py          # Scans and parses YAML/Python task files into database records
+├── reset_db.py               # Database reset utility script for dev and testing
+├── utils/                    # Shared backend helper utilities
+│   ├── __init__.py
+│   ├── task.py               # Task parsing and validation helpers
+│   ├── taskset.py            # Helper functions to check task set viewing/editing access
+│   ├── token_utils.py        # Token generation, hashing, and token cleanup utilities
+│   └── utils.py              # Common algorithms, formatting, and data conversion helpers
+└── routes/                   # Feature-grouped HTML page and REST API route modules
+    ├── __init__.py
+    ├── admin/
+    │   ├── __init__.py
+    │   ├── admin.py          # Admin HTML page routes (dashboard, all users, all task sets, student/teacher detail views)
+    │   └── admin_api.py      # Admin REST API (registration tokens, user deletion, promote admin, password reset, stats)
+    ├── statistic/
+    │   ├── __init__.py
+    │   ├── statistic.py      # Statistics HTML page routes (task stats, student attempts, student task statistics)
+    │   └── statistic_api.py  # Statistics REST API (student attempts, boxplot metrics, per-task aggregates)
+    ├── student/
+    │   ├── __init__.py
+    │   ├── student.py        # Student HTML page routes (task set entry, problem view, task start, demo, profile)
+    │   └── student_api.py    # Student REST API (auth, profile, enrollment, problem actions, move/edit logging)
+    ├── task/
+    │   ├── __init__.py
+    │   ├── task.py           # Task management HTML page routes (task/task set overview, create, editor)
+    │   ├── task_api.py       # Task REST API (Parsons problems CRUD, model answers, favorites)
+    │   └── task_set_api.py   # TaskSet REST API (task sets CRUD, permissions/viewers, student list, event export)
+    ├── teacher/
+    │   ├── __init__.py
+    │   ├── teacher.py        # Teacher HTML page routes (dashboard, profile, instructions, index, SAML test)
+    │   └── teacher_api.py    # Teacher REST API (login/logout, registration, profile updates, SAML SSO, teacher lookup)
+    ├── test/
+    │   ├── __init__.py
+    │   └── test_api.py       # Test API endpoints (database reset for automated testing)
+    └── utils/
+        ├── __init__.py
+        ├── commons.py        # Route helpers (template rendering, session enforcement, 404 validations)
+        └── utils.py          # Miscellaneous routes (e.g., logo asset serving)
 ```
 
 ---
@@ -61,26 +92,34 @@ backend/
 
 ```mermaid
 flowchart TD
-    A[FastAPI app starts] --> B[lifespan context manager]
-    B --> C[init_db: CREATE tables if not exist]
-    C --> D[seed_db]
-    D --> E{Default teacher exists?}
-    E -- No --> F[Create teacher: mattiruotsalainen]
-    E -- Yes --> G[Skip]
-    F --> H[migrate_tasks]
-    G --> H
-    H --> I[Scan parsons_probs/ for .yaml + .py pairs]
-    I --> J{Task already in DB?}
-    J -- No --> K[Parse YAML + Python → insert Parsons row]
-    J -- Yes --> L[Skip]
-    K --> M[seed default TaskList: starter-list]
-    L --> M
-    M --> N{starter-list exists?}
-    N -- No --> O[Create TaskList with unique_link_code=starter-list]
+    A[FastAPI App Starts] --> B[Lifespan Context Manager]
+    B --> C{AUTO_INIT_DB == true?}
+    C -- Yes --> D[init_db: CREATE tables if not exist]
+    C -- No --> E{RUN_SEED_ON_STARTUP == true?}
+    D --> E
+    E -- No --> S[cleanup_old_registration_tokens]
+    E -- Yes --> F[seed_db]
+    F --> G{Default teacher exists?}
+    G -- No --> H[Create Admin Teacher: mattiruotsalainen]
+    G -- Yes --> I[Keep existing teacher]
+    H --> J{TEACHER_REGISTRATION_TOKEN env set?}
+    I --> J
+    J -- Yes --> K[Seed registration token]
+    J -- No --> L[migrate_tasks]
+    K --> L
+    L --> M[Scan parsons_probs/ for .yaml + .py pairs]
+    M --> N{Task already in DB?}
+    N -- No --> O[Parse YAML + Python → insert Parsons row]
     N -- Yes --> P[Skip]
-    O --> Q[Assign first 2 tasks to starter-list]
+    O --> Q[Seed default TaskSet: starter-list]
     P --> Q
-    Q --> R[App ready to serve requests]
+    Q --> R{starter-list TaskSet exists?}
+    R -- No --> T[Create TaskSet with unique_link_code=starter-list]
+    R -- Yes --> U[Check exercises]
+    T --> U
+    U --> V[Ensure first 2 tasks assigned to starter-list]
+    V --> S
+    S --> W[App Ready to Serve Requests]
 ```
 
 ---
@@ -120,9 +159,9 @@ flowchart LR
 
 # Student Auth (Session Cookie)
 
-Students must first **register** with a username, password, and email, then **login** with their credentials. On success, the backend issues a **session cookie** (`student_session`, HTTP-only, rolling 8-hour expiry) containing the student's database ID.
+Students authenticate via email and password. On successful registration or login, the backend issues an **HTTP-only session cookie** (`student_session`, rolling 7-day / 168-hour expiry) holding an opaque random session token (`secrets.token_urlsafe(32)`).
 
-On protected routes, `get_current_student_session` checks the cookie, verifies the session hasn't expired, and refreshes the activity timestamp.
+Protected routes use `get_current_student_session` (or `require_student_session`) to validate the cookie token against the database, check the 168-hour activity window, and update the student's `last_activity_at` timestamp.
 
 ---
 
@@ -130,34 +169,40 @@ On protected routes, `get_current_student_session` checks the cookie, verifies t
 
 ```mermaid
 flowchart LR
-    A[POST /api/student_register] --> B{Username/email unique?}
-    B -- No --> C[400 Username or email already exists]
-    B -- Yes --> D{Valid constraints?}
-    D -- No --> E[400 Invalid input]
-    D -- Yes --> F[Create Student record + hash password]
-    F --> G[Return 200 success]
+    A["POST /api/student_register"] --> B{"Valid input & constraints?"}
+    B -- No --> C["400 Bad Request"]
+    B -- Yes --> D{"Email unique?"}
+    D -- No --> E["400 Email already registered"]
+    D -- Yes --> F["Create Student record & hash password"]
+    F --> G["Generate random session_token"]
+    G --> H{"unique_link_code provided?"}
+    H -- Yes --> I["Create StudentTaskSetEnrollment"]
+    H -- No --> J["Skip enrollment"]
+    I --> K["Set HTTP-only cookie: student_session"]
+    J --> K
+    K --> L["Return 200 JSON with student id"]
 ```
 
 ---
 
-## Login
 
+## Login Flow
 ```mermaid
 flowchart LR
-    A[GET /set/code] --> B{student_session cookie valid?}
-    B -- Yes --> C[Redirect to /set/code/tasks]
-    B -- No --> D[Serve nickname.html]
-    D --> E[POST /api/student_login]
-    E --> F[authenticate_student]
-    F --> G{Valid credentials?}
-    G -- No --> H[400 Incorrect username or password]
-    G -- Yes --> I[Update last_activity_at]
-    I --> J{unique_link_code provided?}
-    J -- Yes --> K[Associate with TaskList]
-    J -- No --> L[Keep existing task_list_id]
-    K --> M[Set HTTP-only cookie: student_session]
+    A["GET /{username}/set/{code}"] --> B{"student_session cookie valid & enrolled?"}
+    B -- Yes --> C["Redirect to /{username}/set/{code}/tasks"]
+    B -- No --> D["Serve student/student-index.html"]
+    D --> E["POST /api/student_login"]
+    E --> F["authenticate_student"]
+    F --> G{"Valid credentials?"}
+    G -- No --> H["400 Incorrect email or password"]
+    G -- Yes --> I["Generate session_token & update last_activity_at"]
+    I --> J{"unique_link_code provided?"}
+    J -- Yes --> K["Enroll in TaskSet if not enrolled"]
+    J -- No --> L["Skip enrollment"]
+    K --> M["Set HTTP-only cookie: student_session"]
     L --> M
-    M --> N[Return JSON: student_id]
+    M --> N["Return JSON: student_id & username"]
 ```
 
 ---
@@ -166,117 +211,74 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A[Protected route request] --> B[get_current_student_session]
-    B --> C{Cookie present?}
-    C -- No --> D[401 Unauthorized]
-    C -- Yes --> E[Extract student ID]
-    E --> F{Student in DB?}
+    A["Protected route request"] --> B["get_current_student_session"]
+    B --> C{"student_session cookie present?"}
+    C -- No --> D["401 Unauthorized / Return None"]
+    C -- Yes --> E["Look up Student by session_token"]
+    E --> F{"Student found in DB?"}
     F -- No --> D
-    F -- Yes --> G{last_activity_at > 8h ago?}
+    F -- Yes --> G{"last_activity_at > 168h ago?"}
     G -- Yes --> D
-    G -- No --> H[Update last_activity_at]
-    H --> I[Return Student object]
+    G -- No --> H["Update last_activity_at = now"]
+    H --> I["Return Student object"]
 ```
 ## All API Endpoints
 
 ### Page Routes
 
-These routes serve HTML pages (templates). Paths and access control are implemented in the `backend/routes/` modules.
-
-| Method | Path | Auth | Description |
-|---|---|---|---|
-| GET | `/` | None | Main index page (`templates/index.html`) |
-| GET | `/teacher-dashboard` | Teacher (cookie/JWT) | Teacher dashboard selector (`templates/teacher_dashboard.html`) |
-| GET | `/teacher/profile` | Teacher (cookie/JWT) | Teacher profile page (`templates/teacher_profile.html`) |
-| GET | `/teacher-register` | None | Teacher registration page (`templates/teacher_register.html`) |
-| GET | `/instructions` | Teacher (cookie/JWT) | Teacher instructions page (`templates/instructions.html`) |
-| GET | `/instructions/teacher-content` | Teacher (cookie/JWT) | Teacher instructions fragment (`templates/instructions_teacher_fragment.html`) |
-| GET | `/task` | None | Problem viewer page (`templates/task.html`) |
-| GET | `/demo` | None | Demo task page (`templates/demo.html`) |
-| GET | `/student-start-task` | None | Student start page (`templates/student_start_task.html`) |
-| GET | `/student-register` | None | Student registration page (`templates/student_register.html`) |
-| GET | `/student/profile` | Student session required | Student profile page (`templates/student_profile.html`) |
-| GET | `/{username}/set/{unique_link_code}` | None | Student entry page; redirects to tasks page if already enrolled |
-| GET | `/{username}/set/{unique_link_code}/tasks` | Student session required | Task list page for a task set (`templates/task_set.html`) |
-| GET | `/{username}/set/{unique_link_code}/tasks/{task_id}` | Student session required | Student problem page (`templates/student_problem.html`) |
-| GET | `/{username}/set/{unique_link_code}/tasks/{task_id}/start` | Student session required | Task start page (`templates/student_start_task.html`) |
-| GET | `/global-statistics` | Teacher (cookie/JWT) | Global statistics / exercise list (`templates/global_statistics.html`) |
-| GET | `/create-task`<br>`/create-task.html` | Teacher (cookie/JWT) | Create task page (`templates/create_task.html`) |
-| GET | `/create-task-editor`<br>`/create-task-editor.html` | Teacher (cookie/JWT) | Create task editor (`templates/create_task_editor.html`) |
-| GET | `/task-set-overview` | Teacher (cookie/JWT) | Task set overview (`templates/task_set_overview.html`) |
-| GET | `/create-task-set` | Teacher (cookie/JWT) | Create task set page (`templates/create_task_set.html`) |
-| GET | `/heatmap` | Teacher (cookie/JWT) | Task set heatmap page (`templates/heatmap.html`) |
-| GET | `/task-statistics` | Teacher (cookie/JWT) | Task statistics UI (`templates/task_statistics.html`) |
-| GET | `/student-attempts` | Teacher (cookie/JWT) | Student attempts UI (`templates/student_attempts.html`) |
-| GET | `/student-task-statistics` | Teacher (cookie/JWT) | Per-student task statistics UI (`templates/student_task_statistics.html`) |
-| GET | `/all-tasksets` | Admin teacher only | Admin view of all task sets (`templates/all_tasksets.html`) |
-| GET | `/admin-dashboard` | Admin teacher only | Admin dashboard (`templates/admin_dashboard.html`) |
-| GET | `/all-users` | Admin teacher only | Admin view of all users (`templates/all_users.html`) |
-| GET | `/admin/admins_teacher_view` | Admin teacher only | Admin view of a teacher's sets/tasks (`templates/admins_teacher_view.html`) |
-| GET | `/privacy-policy` | None | Privacy policy page (`templates/privacy_policy.html`) |
-| GET | `/data-retention-policy` | None | Data retention policy page (`templates/data_retention_policy.html`) |
-| GET | `/contact` | None | Contact page (`templates/contact.html`) |
-| GET | `/dev/db` | Development mode only | Dev DB management page (requires `DEVELOPMENT_MODE`) |
-| GET | `/ohtuproj_logo.png` | None | Navbar logo image (served from project root) |
----
-
-### Auth Endpoints
-
-| Method | Path | Auth | Description |
-|---|---|---|---|
-| POST | `/api/login/access-token` | None | Teacher login (OAuth2 form). Returns JWT and sets `access_token` cookie |
-| POST | `/api/logout` | None | Clears `access_token` cookie |
-| GET | `/api/me` | Teacher JWT / cookie | Returns current teacher info (`id`, `username`, `email`, `is_admin_teacher`) |
-| POST | `/api/teacher_register` | None | Register a new teacher (requires valid registration token) |
-
-Additionally, student auth endpoints are defined under student routes (see Student API):
-
-| Method | Path | Auth | Description |
-|---|---|---|---|
-| POST | `/api/student_register` | None | Create a student account |
-| POST | `/api/student_login` | None | Student login; sets `student_session` cookie |
-| POST | `/api/student_logout` | None | Clears `student_session` cookie |
-| GET | `/api/student/me` | Student session cookie | Returns current student username |
+| Method | Path | Auth | Template File | Description |
+|---|---|---|---|---|
+| `GET` | `/` | None | `templates/teacher/index.html` | Public landing / home page |
+| `GET` | `/teacher-dashboard` | Teacher (JWT/cookie) | `templates/teacher/teacher-dashboard.html` | Teacher dashboard selector |
+| `GET` | `/teacher/profile` | Teacher (JWT/cookie) | `templates/teacher/teacher-profile.html` | Teacher profile page |
+| `GET` | `/teacher-register` | None | `templates/teacher/teacher-register.html` | Teacher registration page |
+| `GET` | `/instructions` | None | `templates/teacher/instructions.html` | Teacher public instructions |
+| `GET` | `/instructions/teacher-content` | Teacher (JWT/cookie) | `templates/teacher/instructions-teacher-fragment.html` | Authenticated instructions content fragment |
+| `GET` | `/internal/saml-test` | SAML Enabled | `templates/teacher/saml-test.html` | Internal test page for SAML SSO integration |
+| `GET` | `/task` | None | `templates/task/task.html` | Standalone problem viewer page |
+| `GET` | `/task-details` | Teacher (JWT/cookie) | `templates/task/task-details.html` | Teacher task details view |
+| `GET` | `/task-set-overview` | Teacher (JWT/cookie) | `templates/task/task-set-overview.html` | Task set management overview |
+| `GET` | `/create-task`<br>`/create-task.html` | Teacher (JWT/cookie) | `templates/task/create-task.html` | Task creation wizard |
+| `GET` | `/create-task-editor`<br>`/create-task-editor.html` | Teacher (JWT/cookie) | `templates/task/create-task-editor.html` | In-depth task editor UI |
+| `GET` | `/create-task-set` | Teacher (JWT/cookie) | `templates/task/create-task-set.html` | Create task set page |
+| `GET` | `/global-statistics` | Teacher (JWT/cookie) | `templates/statistic/global-statistics.html` | Global problem statistics and catalog |
+| `GET` | `/task-statistics` | Teacher (JWT/cookie) | `templates/statistic/task-statistics.html` | Single task statistics & boxplots UI |
+| `GET` | `/student-attempts` | Teacher (JWT/cookie) | `templates/statistic/student-attempts.html` | Student attempt browser UI |
+| `GET` | `/student-task-statistics` | Teacher (JWT/cookie) | `templates/statistic/student-task-statistics.html` | Per-student task telemetry statistics UI |
+| `GET` | `/student-start-task` | Student session | `templates/student/student-start-task.html` | Generic student task start page |
+| `GET` | `/student-register` | None | `templates/student/student-register.html` | Student registration page |
+| `GET` | `/student/profile` | Student session | `templates/student/student-profile.html` | Student profile and joined sets page |
+| `GET` | `/{username}/set/{unique_link_code}` | None | `templates/student/student-index.html` | Student entry page (redirects to `/tasks` if enrolled) |
+| `GET` | `/{username}/set/{unique_link_code}/tasks` | Student session | `templates/task/task-set.html` | Task list page for an enrolled set |
+| `GET` | `/{username}/set/{unique_link_code}/tasks/{task_id}` | Student session | `templates/student/student-problem.html` | Student problem solving interface |
+| `GET` | `/{username}/set/{unique_link_code}/tasks/{task_id}/start` | Student session | `templates/student/student-start-task.html` | Task pre-start instruction page |
+| `GET` | `/demo`<br>`/{username}/set/{unique_link_code}/tasks/demo`<br>`/{username}/set/{unique_link_code}/tasks/demo/start` | None | `templates/student/demo.html` | Interactive demo task |
+| `GET` | `/all-tasksets` | Admin teacher | `templates/admin/all-tasksets.html` | Admin view of all task sets |
+| `GET` | `/admin-dashboard` | Admin teacher | `templates/admin/admin-dashboard.html` | Admin dashboard |
+| `GET` | `/all-users` | Admin teacher | `templates/admin/all-users.html` | Admin user management page |
+| `GET` | `/admin/admins-teacher-view` | Admin teacher | `templates/admin/admins-teacher-view.html` | Admin view of a specific teacher's sets/tasks |
+| `GET` | `/admin/admins-student-view` | Admin teacher | `templates/admin/admins-student-view.html` | Admin view of a student's sets and attempts |
+| `GET` | `/privacy-policy` | None | `templates/common/privacy-policy.html` | Privacy policy page |
+| `GET` | `/contact` | None | `templates/common/contact.html` | Contact page |
+| `GET` | `/ohtuproj_logo.png` | None | N/A | Serves the project logo image asset |
 
 ---
 
-### Task Endpoints
+### Teacher & Authentication Endpoints
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| GET | `/api/tasks` | None | List public tasks (summary view) |
-| GET | `/api/tasks/{task_id}` | None | Get full task data including code blocks and solution |
-| GET | `/api/my_tasks` | Teacher JWT / cookie | List tasks created by the authenticated teacher |
-| POST | `/api/tasks/{task_id}/favorite` | Teacher JWT / cookie | Favorite a task |
-| DELETE | `/api/tasks/{task_id}/favorite` | Teacher JWT / cookie | Unfavorite a task |
-| POST | `/api/problems` | Teacher JWT / cookie | Create a new Parsons problem |
-| GET | `/api/problems/{task_id}/editable` | Teacher JWT / cookie | Get editable task configuration data |
-| PUT | `/api/problems/{task_id}` | Teacher JWT / cookie | Edit/update an existing task |
-| DELETE | `/api/problems/{task_id}` | Teacher JWT / cookie | Delete a task (soft/hard depending on attempts) |
-
----
-
-### Task Set Endpoints
-
-These endpoints cover both teacher-facing task-set management and student-facing retrieval by unique code.
-
-| Method | Path | Auth | Description |
-|---|---|---|---|
-| GET | `/api/my_sets` | Teacher JWT/cookie | List task sets accessible to the current teacher |
-| GET | `/api/my_sets/{task_set_id}` | Teacher JWT/cookie | Detailed task set info (teacher view) |
-| GET | `/api/my_sets/{code}/tasks` | Teacher JWT/cookie or public | Get tasks in a task set by unique link code or numeric id |
-| GET | `/api/my_sets/{code}/info` | Teacher JWT/cookie or public | Get task set metadata by unique link code or numeric id |
-| POST | `/api/create_task_set` | Teacher JWT/cookie | Create a new task set collection |
-| PATCH | `/api/my_sets/{task_set_id}/expires_at` | Teacher JWT/cookie | Set expiration date for a task set |
-| DELETE | `/api/my_sets/{task_set_id}` | Teacher JWT/cookie | Delete a task set |
-| PATCH | `/api/my_sets/{task_set_id}/tasks/{task_id}/hidden` | Teacher JWT/cookie | Hide or unhide a task in a set |
-| GET | `/api/my_sets/{task_set_id}/viewers` | Teacher JWT/cookie | List teachers who have shared viewing permissions |
-| POST | `/api/my_sets/{task_set_id}/viewers` | Teacher JWT/cookie | Share task set view access with another teacher |
-| DELETE | `/api/my_sets/{task_set_id}/viewers/{teacher_id}` | Teacher JWT/cookie | Revoke viewing access of a teacher |
-| GET | `/api/my_sets/{task_set_id}/students` | Teacher JWT/cookie | List students enrolled in the task set |
-| DELETE | `/api/my_sets/{task_set_id}/students/{student_username}` | Teacher JWT/cookie | Remove student from task set |
-| GET | `/api/my_sets/{task_set_id}/heatmap` | Teacher JWT/cookie | Retrieve task completion heatmap statistics |
-
+| `POST` | `/api/login/access-token` | None | Teacher login (OAuth2 form). Returns JWT and sets `access_token` cookie |
+| `POST` | `/api/logout` | None | Clears the `access_token` cookie |
+| `GET` | `/api/me` | Teacher (JWT/cookie) | Returns authenticated teacher info (`id`, `username`, `email`, `is_admin_teacher`, `role`) |
+| `POST` | `/api/teacher_register` | None | Register a teacher account (requires valid registration token) |
+| `GET` | `/api/teacher/profile` | Teacher (JWT/cookie) | Returns teacher profile information (`username`, `email`, `created_at`) |
+| `POST` | `/api/teacher/profile/email` | Teacher (JWT/cookie) | Updates teacher email (verifies current password) |
+| `POST` | `/api/teacher/profile/password` | Teacher (JWT/cookie) | Updates teacher password (verifies current password) |
+| `GET` | `/api/teachers/lookup` | Teacher (JWT/cookie) | Lookup active teacher by username or email |
+| `GET` | `/auth/saml/login` | None | Initiates SAML 2.0 SSO authentication redirect |
+| `GET` | `/auth/saml/metadata` | None | Serves SAML Service Provider metadata XML |
+| `POST` | `/auth/saml/acs` | None | SAML Assertion Consumer Service (handles IdP response, provisions user, sets cookie) |
 
 ---
 
@@ -284,23 +286,68 @@ These endpoints cover both teacher-facing task-set management and student-facing
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| POST | `/api/student_register` | None | Create a student account |
-| POST | `/api/student_login` | None | Student login; sets `student_session` cookie. Optionally joins a task set if `unique_link_code` is provided |
-| POST | `/api/student_logout` | None | Clears `student_session` cookie |
-| GET | `/api/student/me` | Student session cookie | Returns current student username |
-| GET | `/api/student/profile` | Student session cookie | Returns current student profile |
-| POST | `/api/student/profile/email` | Student session cookie | Updates student email |
-| POST | `/api/student/profile/password` | Student session cookie | Updates student password |
-| POST | `/api/sets/{unique_link_code}/join` | Student session cookie | Enroll current student into the TaskSet |
-| GET | `/api/sets/{unique_link_code}/is-enrolled` | Student session cookie optional | Returns enrollment status |
-| GET | `/api/sets/{unique_link_code}/tasks/{task_id}` | Student session cookie | Fetch a single task for the task set (student view) |
-| GET | `/api/sets/{unique_link_code}/tasks/{task_id}/has-started` | Student session cookie | Returns whether the student has started this task |
-| GET | `/api/sets/{unique_link_code}/tasks/{task_id}/my-completion-status` | Student session cookie | Returns attempt and completion counts |
-| POST | `/api/sets/{unique_link_code}/tasks/{task_id}/start` | Student session cookie | Start a task: creates `StudentTaskEnrollment` and `TaskSession` |
-| POST | `/api/sets/{unique_link_code}/tasks/{task_id}/enter` | Student session cookie | Record entry and create `TaskSession` |
-| POST | `/api/sets/{unique_link_code}/tasks/{task_id}/submit-result` | Student session cookie | Submit test results: creates `TaskAttempt` and associated events |
-| POST | `/api/sets/{unique_link_code}/tasks/{task_id}/record-exit` | Student session cookie | Record exit for a `TaskSession` |
-| GET | `/api/students/{student_username}/tasks/{task_id}/moves` | Teacher JWT/cookie | Teacher view of events (requires `set_id` query param) |
+| `POST` | `/api/student_register` | None | Register a student account (sets `student_session` cookie and optional auto-enrollment) |
+| `POST` | `/api/student_login` | None | Student login with email & password (sets `student_session` cookie, optional auto-enrollment) |
+| `POST` | `/api/student_logout` | Student session | Invalidates session token in DB and clears `student_session` cookie |
+| `GET` | `/api/student/me` | Student session | Returns current student username |
+| `GET` | `/api/student/profile` | Student session | Returns joined task sets and completion status |
+| `POST` | `/api/student/profile/email` | Student session | Updates student email (verifies current password) |
+| `POST` | `/api/student/profile/password` | Student session | Updates student password (verifies current password) |
+| `GET` | `/api/sets/{unique_link_code}/info` | Student session / Public | Returns task set metadata |
+| `POST` | `/api/sets/{unique_link_code}/join` | Student session | Enrolls authenticated student into the task set |
+| `GET` | `/api/sets/{unique_link_code}/is-enrolled` | Student session (optional) | Returns `{ "enrolled": bool }` status |
+| `GET` | `/api/sets/{unique_link_code}/tasks-status` | Student session | Batch returns completion and start status for all tasks in the set |
+| `GET` | `/api/sets/{unique_link_code}/tasks/{task_id}` | Student session | Fetches student-safe problem configuration for a task in a set |
+| `GET` | `/api/sets/{unique_link_code}/tasks/{task_id}/has-started` | Student session | Checks if the student has started this task |
+| `GET` | `/api/sets/{unique_link_code}/tasks/{task_id}/my-completion-status` | Student session | Returns attempts count and completion status |
+| `POST` | `/api/sets/{unique_link_code}/tasks/{task_id}/start` | Student session | Starts task session and creates `StudentTaskEnrollment` |
+| `POST` | `/api/sets/{unique_link_code}/tasks/{task_id}/enter` | Student session | Records task entry event |
+| `POST` | `/api/sets/{unique_link_code}/tasks/{task_id}/submit-result` | Student session | Submits attempt, test execution result, move and edit telemetry |
+| `POST` | `/api/sets/{unique_link_code}/tasks/{task_id}/record-exit` | Student session | Records exit event for active task session |
+| `GET` | `/api/students/{student_id}/tasks/{task_id}/moves` | Teacher (JWT/cookie) | Teacher view of student move and edit events (requires `set_id` query param) |
+
+---
+
+### Task & Problem Endpoints
+
+| Method | Path | Auth | Description |
+|---|---|---|---|
+| `GET` | `/api/tasks` | None | List public tasks (summary view) |
+| `GET` | `/api/tasks/{task_id}` | None | Get full task data (including code blocks and solution) |
+| `GET` | `/api/my_tasks` | Teacher (JWT/cookie) | List tasks created by the authenticated teacher |
+| `POST` | `/api/tasks/{task_id}/favorite` | Teacher (JWT/cookie) | Mark a task as favorite |
+| `DELETE` | `/api/tasks/{task_id}/favorite` | Teacher (JWT/cookie) | Remove task from favorites |
+| `POST` | `/api/problems` | Teacher (JWT/cookie) | Create a new Parsons problem |
+| `GET` | `/api/problems/{task_id}/editable` | Teacher (JWT/cookie) | Get editable problem configuration data |
+| `PUT` | `/api/problems/{task_id}` | Teacher (JWT/cookie) | Update an existing problem |
+| `DELETE` | `/api/problems/{task_id}` | Teacher (JWT/cookie) | Delete a problem (soft or hard delete based on existing attempts) |
+| `GET` | `/api/problems/{task_id}/model-answer` | Teacher (JWT/cookie) | Get model answer details for a problem |
+| `PUT` | `/api/problems/{task_id}/model-answer` | Teacher (JWT/cookie) | Update or set model answer for a problem |
+
+---
+
+### Task Set Endpoints
+
+| Method | Path | Auth | Description |
+|---|---|---|---|
+| `GET` | `/api/my_sets` | Teacher (JWT/cookie) | List all task sets owned by or shared with the teacher |
+| `GET` | `/api/my_sets/{task_set_id}` | Teacher (JWT/cookie) | Get detailed task set information |
+| `GET` | `/api/my_sets/{code}/tasks` | Teacher / Public | Get list of tasks in a task set by unique code or numeric ID |
+| `GET` | `/api/my_sets/{code}/info` | Teacher / Public | Get task set metadata |
+| `POST` | `/api/create_task_set` | Teacher (JWT/cookie) | Create a new task set |
+| `PATCH` | `/api/my_sets/{task_set_id}/opens_at` | Teacher (JWT/cookie) | Set scheduled opening timestamp for a task set |
+| `PATCH` | `/api/my_sets/{task_set_id}/expires_at` | Teacher (JWT/cookie) | Set scheduled closing/expiration timestamp for a task set |
+| `DELETE` | `/api/my_sets/{task_set_id}` | Teacher (JWT/cookie) | Delete a task set |
+| `PATCH` | `/api/my_sets/{task_set_id}/tasks/{task_id}/hidden` | Teacher (JWT/cookie) | Toggle hidden visibility status of a task in a set |
+| `PUT` | `/api/my_sets/{task_set_id}/tasks` | Teacher (JWT/cookie) | Bulk update / reorder tasks in a task set |
+| `POST` | `/api/my_sets/{task_set_id}/tasks` | Teacher (JWT/cookie) | Add an existing task to a task set |
+| `GET` | `/api/my_sets/{task_set_id}/viewers` | Teacher (JWT/cookie) | List teachers with shared view access to the task set |
+| `POST` | `/api/my_sets/{task_set_id}/viewers` | Teacher (JWT/cookie) | Share task set view access with another teacher |
+| `DELETE` | `/api/my_sets/{task_set_id}/viewers/{teacher_id}` | Teacher (JWT/cookie) | Revoke view access from a teacher |
+| `GET` | `/api/my_sets/{task_set_id}/students` | Teacher (JWT/cookie) | List enrolled students and completion progress |
+| `DELETE` | `/api/my_sets/{task_set_id}/students/{student_id}` | Teacher (JWT/cookie) | Remove an enrolled student from the task set |
+| `GET` | `/api/my_sets/{task_set_id}/heatmap` | Teacher (JWT/cookie) | Retrieve task completion heatmap statistics |
+| `POST` | `/api/my_sets/{task_set_id}/initial-events-export` | Teacher (JWT/cookie) | Export student attempt and movement telemetry logs |
 
 ---
 
@@ -308,14 +355,16 @@ These endpoints cover both teacher-facing task-set management and student-facing
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| POST | `/api/admin/registration-tokens` | Admin teacher | Generate a teacher registration token |
-| GET | `/api/admin/registration-tokens` | Admin teacher | List generated registration tokens |
-| DELETE | `/api/admin/registration-tokens/{token_id}` | Admin teacher | Revoke/delete a registration token |
-| GET | `/api/admin/statistics/user-activity` | Admin teacher | Retrieve statistics on user activity |
-| GET | `/api/all-tasksets` | Admin teacher | Retrieve all system task sets |
-| GET | `/api/admin/users` | Admin teacher | List all system users (teachers and students) |
-| DELETE | `/api/admin/users/{role}/{user_id}` | Admin teacher | Delete a student or teacher from the database |
-| POST | `/api/admin/users/teacher/{user_id}/make-admin` | Admin teacher | Promote a teacher to admin status |
+| `POST` | `/api/admin/registration-tokens` | Admin teacher | Generate a new teacher registration token |
+| `GET` | `/api/admin/registration-tokens` | Admin teacher | List active registration tokens |
+| `DELETE` | `/api/admin/registration-tokens/{token_id}` | Admin teacher | Revoke / delete a registration token |
+| `GET` | `/api/admin/statistics/user-activity` | Admin teacher | Retrieve active user metrics (7-day daily breakdown, 6-month monthly average) |
+| `GET` | `/api/all-tasksets` | Admin teacher | List all task sets in the system across all teachers |
+| `GET` | `/api/admin/users` | Admin teacher | List all teachers and students in the system |
+| `DELETE` | `/api/admin/users/{role}/{user_id}` | Admin teacher | Delete a student or teacher account (requires admin password) |
+| `POST` | `/api/admin/users/teacher/{user_id}/make-admin` | Admin teacher | Permanently promote a teacher to admin (requires admin password) |
+| `POST` | `/api/admin/users/{role}/{user_id}/reset-password` | Admin teacher | Reset student/teacher password to a new temporary token (requires admin password) |
+| `GET` | `/api/admin/students/{student_id}` | Admin teacher | Get detailed student information, enrolled task sets, and task attempts |
 
 ---
 
@@ -323,9 +372,10 @@ These endpoints cover both teacher-facing task-set management and student-facing
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| GET | `/api/students/{student_username}/attempts` | Teacher JWT/cookie | Get all attempts for a student |
-| GET | `/api/students/{student_username}/tasks/{task_id}/statistics` | Teacher JWT/cookie | Get task-specific statistics for a student |
-| GET | `/api/tasks/{task_id}/statistics` | Teacher JWT/cookie | Retrieve overall execution statistics for a specific task |
+| `GET` | `/api/students/{student_id}/attempts` | Teacher (JWT/cookie) | Get all task attempts for a specific student |
+| `GET` | `/api/students/{student_id}/tasks/{task_id}/statistics` | Teacher (JWT/cookie) | Get detailed statistics for a specific student and task |
+| `GET` | `/api/tasksets/{task_set_code}/tasks/statistics` | Teacher (JWT/cookie) | Get aggregated completion statistics for all tasks in a set |
+| `GET` | `/api/tasks/{task_id}/statistics` | Teacher (JWT/cookie) | Get global execution statistics & boxplot metrics for a task |
 
 ---
 
@@ -333,6 +383,4 @@ These endpoints cover both teacher-facing task-set management and student-facing
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| POST | `/api/reset-db` | `config.DEVELOPMENT_MODE` | Reset DB schema from development UI |
-| POST | `/api/seed-db` | `config.DEVELOPMENT_MODE` | Re-seed DB from development UI |
-| POST | `/test/reset-db` | `config.TEST_MODE` | Reset and seed DB for automated tests |
+| `POST` | `/test/reset-db` | `config.TEST_MODE == true` | Drop tables, reinitialize schema, and seed default test data |
