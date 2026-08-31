@@ -131,6 +131,7 @@
 | 27.8. | 6:00 | Lisää refactorointia, bugi korjauksia |
 | 28.8. | 7:00 | HY-loginin eteenpäin vienti, pr läpikäynti, bugien korjausta, testien päivittäminen, uudet releaset |
 | 30.8. | 1:00 | Pull requestien läpikäyntiä |
+[ 31.8. | 7:00 | UI hienosäätöjä opettajan ja oppilaan puolella, HY-loginin konffausta, bugien korjauksia |
 | yht   | | | 
 
 ## Victoria Khoreva
