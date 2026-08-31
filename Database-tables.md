@@ -21,6 +21,7 @@ Stores Parsons tasks/exercises.
 - One row per task.
 - Includes task metadata (`title`, `description`, `task_instructions`, `task_type`).
 - Stores task structure and solution data in JSON (`code_blocks`, `correct_solution`).
+- Tracks task mode with `faded` (boolean indicating if the exercise has fill-in-the-blank fields).
 - Tracks visibility status with `is_public`.
 - Linked to the teacher who created it (`created_by_teacher_id`).
 - Referenced by:
@@ -36,7 +37,7 @@ Stores teacher-created collections of tasks that can be shared with students.
 - One row per task set.
 - Contains set title, shareable code (`unique_link_code`), and descriptions (`student_description`, `teacher_description`).
 - Belongs to a teacher (`teacher_id`).
-- Optional expiry time (`expires_at`).
+- Supports scheduled access windows via optional start and end timestamps (`opens_at`, `expires_at`).
 - Referenced by:
   - `task_set_items.task_set_id`
   - `task_set_viewers.task_set_id`
