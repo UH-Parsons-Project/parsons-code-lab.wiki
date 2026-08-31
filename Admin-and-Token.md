@@ -13,6 +13,12 @@ Admins have access to all task sets created on the website. They get full access
 ## All users
 Admins have access to all users on the page. They have the right to delete any student or teacher account, but not admin accounts or their own. 
 
+## Promoting a teacher to admin
+Admins can promote any standard teacher account to have full administrator privileges. This action is irreversable. Promoted teacher accounts can also no longer be deleted.
+
+## Reset user password
+Admins can reset the password for students and teachers. Resetting a password immediately invalidates the user's current password and generates a secure random temporary password (15 characters). The temporary password is displayed once in a popup with a quick-copu button. The users email is also copiable, so the admin can easily send the temporary password via email to the user. Admins cannot reset other admins passwords. There is no way to reset a admins password.
+
 ## Deleting a student
 Deleting a student fully deletes all data related to the students. This includes but is not limited to: username, email, password, activity timestamps, enrollments, task submitions, move history, time spent on tasks. This also removes all their attempt data from global statistics.
 
