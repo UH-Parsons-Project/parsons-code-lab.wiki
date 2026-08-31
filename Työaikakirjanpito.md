@@ -92,8 +92,8 @@
 | 24.8 | 2:00 | Lisätty task set open time ja mahdollisuus kutsua funktioita print tehtävissä |
 | 25.8 | 2:30 | Nopeutettu e2e testit, korjattu task-set-overview bugit, lisätty info palikoiden shufflauksesta ja debug palikoista |
 | 30.8 | 3:45 | Demo tehtävään ohje, create task ui muutoksia, tehtävähaku toiminnallisuuden tägi filtteri kuntoon ja forgot password |
-| 31.8 | 1:00 | Wiki päivitystä ja täydennystä |
-| yht | 171:45 |-- |
+| 31.8 | 1:30 | Wiki päivitystä ja täydennystä, DEBUG ja # blockit aina pohjalle |
+| yht | 172:15 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
