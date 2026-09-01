@@ -134,7 +134,7 @@
 | 30.8. | 1:00 | Pull requestien läpikäyntiä |
 | 31.8. | 7:00 | UI hienosäätöjä opettajan ja oppilaan puolella, HY-loginin konffausta, bugien korjauksia |
 | 1.9.  | 2:00 | PR läpikäynti, bugien korjauksia |
-| yht   | | | 
+| yht   | 129:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
