@@ -94,7 +94,8 @@
 | 30.8 | 3:45 | Demo tehtävään ohje, create task ui muutoksia, tehtävähaku toiminnallisuuden tägi filtteri kuntoon ja forgot password |
 | 31.8 | 1:30 | Wiki päivitystä ja täydennystä, DEBUG ja # blockit aina pohjalle |
 | 1.9 | 0:45 | Changed global statistics -> task database and started fixing student side scaling problem |
-| yht | 173:00 |-- |
+| 2.9 | 1:15 | Student page scaling and localstorage setting fixing|
+| yht | 174:15 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
