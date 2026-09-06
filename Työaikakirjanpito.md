@@ -95,7 +95,8 @@
 | 31.8 | 1:30 | Wiki päivitystä ja täydennystä, DEBUG ja # blockit aina pohjalle |
 | 1.9 | 0:45 | Changed global statistics -> task database and started fixing student side scaling problem |
 | 2.9 | 1:15 | Student page scaling and localstorage setting fixing|
-| yht | 174:15 |-- |
+| 6.9 | 1:00 | Task details page and preview updated to work with all eval types |
+| yht | 175:15 |-- |
 
 ## Vili Mähönen
 | päivä | aika | mitä tein  |
