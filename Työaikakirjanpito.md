@@ -26,7 +26,9 @@
 | 19.8 | 2:20 | Task type -tagien siirto tietokantapohjaisiksi, backend-validointi ja niille testit. |
 | 20.8 | 2:30 | Lisätty admin-näkymään task type -tagien hallintaa ja päivitetty task editorin task type -tagien latausta backendistä|
 | 25.8 | 4:40 | Uudistin admin task-tags näkymän käyttäjäystävällisemmäksi ja tein siitä informatiivisemman |
-| yht | 60:35 | |
+| 28.8 | 3:40 | Yhtenäistetty taginäkymän ulkoasua ja lisätty suomenkielinen lajittelu |
+| 7.9 | 4:30| Lisätty task tagien deactivate- ja restore-toiminnot, monivalinta, vahvistusviestit ja regressiotestit |
+| yht | 68:45 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
