@@ -28,7 +28,8 @@
 | 25.8 | 4:40 | Uudistin admin task-tags näkymän käyttäjäystävällisemmäksi ja tein siitä informatiivisemman |
 | 28.8 | 3:40 | Yhtenäistetty taginäkymän ulkoasua ja lisätty suomenkielinen lajittelu |
 | 7.9 | 4:30| Lisätty task tagien deactivate- ja restore-toiminnot, monivalinta, vahvistusviestit ja regressiotestit |
-| yht | 68:45 | |
+| 8.9 | 1:30 | merge konfliktien kaa vääntöä, docker taistelua |
+| yht | 70:15 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
