@@ -142,7 +142,8 @@
 | 2.9.  | 5:00 | Preview ominaisuus task-statistics näkymään, pieniä UI muutoksia |
 | 3.9.  | 2:00 | PR läpikäynti, bugien korjauksia |
 | 4.9.  | 6:00 | HY-login: Proxyn luonti, Shibboleth konffaus, bugi korjauksia, CSV-exportin faded type päivittäminen |
-| yht   | 142:15 | | 
+| 8.9.  | 2:00 | PR läpikäynti, HY-login säätöjä |
+| yht   | 144:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
