@@ -29,7 +29,8 @@
 | 28.8 | 3:40 | Yhtenäistetty taginäkymän ulkoasua ja lisätty suomenkielinen lajittelu |
 | 7.9 | 4:30| Lisätty task tagien deactivate- ja restore-toiminnot, monivalinta, vahvistusviestit ja regressiotestit |
 | 8.9 | 1:30 | merge konfliktien kaa vääntöä, docker taistelua |
-| yht | 70:15 | |
+| 10.9 | 1:20| konfliktien setvimistä ja alembic vääntöä |
+| yht | 71:35 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
