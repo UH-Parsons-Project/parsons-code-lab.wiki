@@ -30,7 +30,8 @@
 | 7.9 | 4:30| Lisätty task tagien deactivate- ja restore-toiminnot, monivalinta, vahvistusviestit ja regressiotestit |
 | 8.9 | 1:30 | merge konfliktien kaa vääntöä, docker taistelua |
 | 10.9 | 1:20| konfliktien setvimistä ja alembic vääntöä |
-| yht | 71:35 | |
+| 11.9 | 2:10 | regressiotesti ja dokumentaation kirjoitusta |
+| yht | 73:45 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
