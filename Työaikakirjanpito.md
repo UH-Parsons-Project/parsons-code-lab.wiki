@@ -169,7 +169,8 @@
 | 11.8. | 2:00 | Ohjesivun päivittäminen. |
 | 24.8. | 1:30 | UI-säätöä. |
 | 08.9. | 3:30 | bugien fixailua. |
-| yht   | 15:45 | | 
+| 15.9. | 1:30 | debuggaamista. |
+| yht   | 17:15 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
