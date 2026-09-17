@@ -31,7 +31,9 @@
 | 8.9 | 1:30 | merge konfliktien kaa vääntöä, docker taistelua |
 | 10.9 | 1:20| konfliktien setvimistä ja alembic vääntöä |
 | 11.9 | 2:10 | regressiotesti ja dokumentaation kirjoitusta |
-| yht | 73:45 | |
+| 16.9 | 0:30 | fixejä testeihin |
+| 17.9: |0:45| merge ja dokumentaatiota |
+| yht | 75:00 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
