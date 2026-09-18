@@ -150,7 +150,8 @@
 | 10.9. | 3:00 | HY:n tunnuksilla rekisteröinnin implementointi |
 | 11.9. | 1:00 | HY rekisteröinnin korjauksia |
 | 14.9. | 3:00 | Task editor bugien korjauksia, tupla !BLANK korjaus, test helpereiden päivitys |
-| yht   | 151:15 | | 
+| 18.9. | 2:00 | Bugi korjauksia, Hot reload toiminnon lisääminen devausta varten |
+| yht   | 153:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
