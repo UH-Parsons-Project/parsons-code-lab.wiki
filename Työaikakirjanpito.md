@@ -201,4 +201,4 @@
 | 20.9. | 7:00 | Pari uutta helperiä ja testit käyttämään niitä, actionin cacheen tutustumista ja käyttöön ottoa sekä muuta actionin nopeuttamista jotka eivät auttaneet |
 | 21.9. | 1:30 | Actionrunnerien verio päivitystä ja playwright raporttien tallennus korjaus |
 
-| yht   | | | 
+| yht   | 60:30 | | 
