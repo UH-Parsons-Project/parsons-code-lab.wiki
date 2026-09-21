@@ -178,5 +178,25 @@
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
-| :----:|:-----| :-----|
+| 18.5. | 1:30 | Asiakastapaaminen ja pientä suunnittelua |
+| 21.7. | 1:00 | Asiakastapaaminen |
+| 20.8. | 4:00 | Tutustumista koodikantaan kesän jälkeen |
+| 21.8  | 3:00 | Tutustumista UI ja bugi raportointia |
+| 23.8. | 2:30 | PR:en läpikäyntiä, testaamista ja branchien poistoa |
+| 24.8. | 8:00 | PR:en läpikäyntiä, Github asetuksia, pylint siivousta ja unittest korjausta |
+| 25.8. | 2:00 | PR:en läpikäyntiä, testaamista |
+| 02.9. | 1:00 | PR:en läpikäyntiä, testaamista |
+| 04.9. | 5:00 | PR:en läpikäyntiä, testaamista ja pylint säätöä |
+| 05.9. | 4:00 | PR:en läpikäyntiä, testaamista ja lisää pylint siivousta |
+| 06.9. | 1:00 | PR:en läpikäyntiä, testaamista |
+| 07.9. | 1:30 | Refactor ja testi fixi |
+| 08.9. | 0:30 | PR:en läpikäyntiä |
+| 09.9. | 0:30 | PR:en läpikäyntiä |
+| 11.9. | 1:00 | PR:en läpikäyntiä ja release |
+| 17.9. | 1:30 | PR:en läpikäyntiä, testaamista |
+| 18.9. | 6:00 | Refactorointia, pylint konfausta/siivousta, haavoittuvuuden korjaus ja testausta |
+| 19.9. | 8:00 | Github workflow säätöä, Playwright testien läpikäyntiä ja uusien helperin tekoa sekä testit päivitetty käyttämään niitä |
+| 20.9. | 7:00 | Pari uutta helperiä ja testit käyttämään niitä, actionin cacheen tutustumista ja käyttöön ottoa sekä muuta actionin nopeuttamista jotka eivät auttaneet |
+| 21.9. | 1:30 | Actionrunnerien verio päivitystä ja playwright raporttien tallennus korjaus |
+
 | yht   | | | 
