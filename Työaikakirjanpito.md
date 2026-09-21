@@ -178,6 +178,7 @@
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
+| :---- | :---- | :-------- |
 | 18.5. | 1:30 | Asiakastapaaminen ja pientä suunnittelua |
 | 21.7. | 1:00 | Asiakastapaaminen |
 | 20.8. | 4:00 | Tutustumista koodikantaan kesän jälkeen |
