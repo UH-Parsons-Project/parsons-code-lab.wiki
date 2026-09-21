@@ -33,7 +33,8 @@
 | 11.9 | 2:10 | regressiotesti ja dokumentaation kirjoitusta |
 | 16.9 | 0:30 | fixejä testeihin |
 | 17.9: |0:45| merge ja dokumentaatiota |
-| yht | 75:00 | |
+| 21.9 | 4:25 | task setin kopioinnin aloitus, api route |
+| yht | 79:25 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
