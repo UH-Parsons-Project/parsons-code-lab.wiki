@@ -34,7 +34,8 @@
 | 16.9 | 0:30 | fixejä testeihin |
 | 17.9: |0:45| merge ja dokumentaatiota |
 | 21.9 | 4:25 | task setin kopioinnin aloitus, api route |
-| yht | 79:25 | |
+| 24.9: | 5:20 | task set kopiointiin UI ja testit |
+| yht | 85:45 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
