@@ -176,7 +176,8 @@
 | 24.8. | 1:30 | UI-säätöä. |
 | 08.9. | 3:30 | bugien fixailua. |
 | 15.9. | 3:30 | debuggaamista. |
-| yht   | 19:15 | | 
+| 27.9. | 2:00 | inline-muokkauksen työstäminen. |
+| yht   | 21:15 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
