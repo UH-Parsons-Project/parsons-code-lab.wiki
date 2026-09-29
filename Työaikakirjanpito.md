@@ -204,8 +204,9 @@
 | 19.9. | 8:00 | Github workflow säätöä, Playwright testien läpikäyntiä ja uusien helperin tekoa sekä testit päivitetty käyttämään niitä |
 | 20.9. | 7:00 | Pari uutta helperiä ja testit käyttämään niitä, actionin cacheen tutustumista ja käyttöön ottoa sekä muuta actionin nopeuttamista jotka eivät auttaneet |
 | 21.9. | 1:30 | Actionrunnerien verio päivitystä ja playwright raporttien tallennus korjaus |
-| 25.9. | 8:00 | Redis iplementointia |
+| 25.9. | 8:00 | Redis implementointia |
 | 26.9. | 7:00 | Redis testausta ja korjausta |
 | 27.9. | 6:00 | Redis testausta ja dokumentaatiota |
-| 28.9. | 8:00 | Redis käyttöön stagingilla ja valmistelut prodille, ohjeitten kokoamista ja testailua |
+| 28.9. | 8:00 | Redis käyttöön stagingilla ja valmistelut prodille, ohjeitten kokoamista ja testailua, prodin/stagingin action runnerit up |
+| 29.9. | 5:00 | Redis käyttöön prodilla, testailua ja monitorointia sekä ohjeita paremmaksi ja prodi lisät |
 | yht   | 89:30 | | 
