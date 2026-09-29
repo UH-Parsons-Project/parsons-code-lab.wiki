@@ -209,4 +209,4 @@
 | 27.9. | 6:00 | Redis testausta ja dokumentaatiota |
 | 28.9. | 8:00 | Redis käyttöön stagingilla ja valmistelut prodille, ohjeitten kokoamista ja testailua, prodin/stagingin action runnerit up |
 | 29.9. | 5:00 | Redis käyttöön prodilla, testailua ja monitorointia sekä ohjeita paremmaksi ja prodi lisät |
-| yht   | 89:30 | | 
+| yht   | 94:30 | | 
