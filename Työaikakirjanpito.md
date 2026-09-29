@@ -206,4 +206,4 @@
 | 26.9. | 7:00 | Redis testausta ja korjausta |
 | 27.9. | 6:00 | Redis testausta ja dokumentaatiota |
 | 28.9. | 8:00 | Redis käyttöön stagingilla ja valmistelut prodille, ohjeitten kokoamista ja testailua |
-| yht   | 81:30 | | 
+| yht   | 89:30 | | 
