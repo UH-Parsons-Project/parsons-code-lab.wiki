@@ -181,7 +181,8 @@
 | 15.9. | 3:30 | debuggaamista. |
 | 27.9. | 2:00 | inline-muokkauksen työstäminen. |
 | 29.9. | 0:30 | blokkien inline-muokkauksen debuggaus. |
-| yht   | 21:45 | | 
+| 30.9. | 1:20 | blokkien inline-muokkaus saatu valmiiksi. |
+| yht   | 23:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
