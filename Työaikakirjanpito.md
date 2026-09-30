@@ -37,7 +37,8 @@
 | 24.9: | 5:20 | task set kopiointiin UI ja testit |
 | 28.9 | 01:20 | testien kaa vääntöä ja ui suunnitteluu |
 | 29.9 | 03:40 | ui-suunnittelua ja pop-up vahvistus |
-| yht | 90:45 | |
+| 30.9 | 4:45 | task-setin uudelleennimeys + testit |
+| yht | 95:30 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
