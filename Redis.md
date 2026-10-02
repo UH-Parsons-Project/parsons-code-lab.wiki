@@ -1,4 +1,4 @@
-# Redis-muutosten käyttöönotto ja validointi
+# RRedisin käyttöönotto ja toiminnan varmistus
 
 > ⚠️ Varmista aina ennen aloittamista työskenteletkö **staging- vai production-ympäristössä**.
 
