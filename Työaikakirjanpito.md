@@ -158,7 +158,8 @@
 | 14.9. | 3:00 | Task editor bugien korjauksia, tupla !BLANK korjaus, test helpereiden päivitys |
 | 18.9. | 2:00 | Bugi korjauksia, Hot reload toiminnon lisääminen devausta varten |
 | 21.9. | 4:00 | Deactive merkintä stundent-attempts näkymään, tehtävän kopionti ominaisuus |
-| yht   | 157:15 | | 
+| 2.10. | 4:00 | Listan luonnin pikkusäätöjä, local seedin päivittäminen |
+| yht   | 161:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
