@@ -1,12 +1,14 @@
-# Redisin käyttöönotto ja toiminnan varmistus
+# Redis Deployment and Validation Guide
 
-> ⚠️ Varmista aina ennen aloittamista työskenteletkö **staging- vai production-ympäristössä**.
+> ⚠️ Always verify whether you are working in the **staging** or **production** environment before performing any actions.
 
-## Kirjaudu OpenShiftiin
+## Log in to OpenShift
 
-Kirjaudu OpenShiftiin oikean ympäristön tokenilla.
+Log in to the correct OpenShift cluster using the appropriate environment token.
 
-## Valitse projekti
+---
+
+## Select the Project
 
 ```bash
 oc project timed-parsons
@@ -14,7 +16,7 @@ oc project timed-parsons
 
 ---
 
-## Ota Redis käyttöön
+## Deploy Redis
 
 ### Staging
 
@@ -30,7 +32,9 @@ oc apply -f manifest/production/redis.yaml
 
 ---
 
-## Tarkista Redis deployment
+## Verify Redis Deployment
+
+Ensure the deployment rollout completes successfully.
 
 ### Staging
 
@@ -46,7 +50,9 @@ oc rollout status deployment/faded-parsons-redis -n timed-parsons
 
 ---
 
-## Tarkista Redis-podit
+## Verify Redis Pods
+
+Check that the Redis pod is running correctly.
 
 ### Staging
 
@@ -60,7 +66,7 @@ oc get pods -l app=faded-parsons-redis-staging -n timed-parsons
 oc get pods -l app=faded-parsons-redis -n timed-parsons
 ```
 
-Podin tulee olla tilassa:
+Expected pod status:
 
 ```text
 Running
@@ -68,9 +74,11 @@ Running
 
 ---
 
-## Testaa Redis-yhteys
+## Test Redis Connectivity
 
-Vastauksen tulee olla:
+Verify that Redis is responding correctly.
+
+Expected response:
 
 ```text
 PONG
@@ -90,7 +98,9 @@ oc exec deployment/faded-parsons-redis -n timed-parsons -- redis-cli ping
 
 ---
 
-## Tarkista Redis Service
+## Verify Redis Service
+
+Confirm that the Redis service has been created successfully.
 
 ### Staging
 
@@ -106,7 +116,9 @@ oc get service faded-parsons-redis -n timed-parsons
 
 ---
 
-## Ota sovellus käyttöön
+## Deploy the Application
+
+Once Redis is running, deploy the application.
 
 ### Staging
 
@@ -122,19 +134,33 @@ oc apply -f manifest/production/deployment.yaml
 
 ---
 
-## Tarkista sovelluksen deployment
+## Verify Application Deployment
 
-Aja sama rollout-tarkistus kuin Redisille käyttäen sovelluksen deployment-nimeä.
+Check that the application deployment rollout completes successfully using the appropriate deployment name.
+
+Example:
+
+```bash
+oc rollout status deployment/<deployment-name> -n timed-parsons
+```
 
 ---
 
-## Tarkista sovelluksen podit
+## Verify Application Pods
 
-Varmista, että uusi podi on käynnissä ilman virheitä.
+Ensure that the new application pod starts successfully and reaches the `Running` state without errors.
+
+Example:
+
+```bash
+oc get pods -n timed-parsons
+```
 
 ---
 
-## Tarkista lokit
+## Check Application Logs
+
+Verify that the application starts correctly and can connect to Redis.
 
 ### Staging
 
@@ -148,40 +174,51 @@ oc logs deployment/faded-parsons-staging -n timed-parsons --tail=100
 oc logs deployment/faded-parsons-production -n timed-parsons --tail=100
 ```
 
-Lokista ei saa löytyä esimerkiksi:
+The logs should not contain errors such as:
 
 ```text
 ModuleNotFoundError: No module named 'redis'
+ConnectionError
+TimeoutError
 ```
 
 ---
 
-## Testaa cache selaimella
+## Validate Caching Functionality
 
-1. Avaa sovellus.
-2. Kirjaudu opettajana.
-3. Avaa Task Setin tilastosivu.
-4. Odota että tilastot latautuvat.
-5. Päivitä sivu.
+Open the application and navigate to a Redis-enabled statistics page.
 
-### Ensimmäinen lataus
+### Test Steps
+
+- Log in as a teacher.
+- Open a Task Set statistics page.
+- Wait for the statistics to finish loading.
+- Refresh the page.
+
+### First Request
+
+Expected behavior:
 
 ```text
 Cache Miss
-Tilastot lasketaan
-Tulos tallennetaan Redisiin
+Statistics are calculated
+Result is stored in Redis
 ```
 
-### Toinen lataus
+### Second Request
+
+Expected behavior:
 
 ```text
 Cache Hit
-Valmis tulos palautetaan Redisistä
+Cached result is returned from Redis
 ```
 
 ---
 
-## Tarkista Redis-avaimet
+## Verify Redis Keys
+
+Confirm that cache keys are being created in Redis.
 
 ### Staging
 
@@ -191,55 +228,37 @@ oc exec deployment/faded-parsons-redis-staging -n timed-parsons -- redis-cli --s
 
 ### Production
 
-```bash oc exec deployment/faded-par*ons-redis -n timed-parsons -- redis-cli --scan --pattern 'stats:*'
+```bash
+oc exec deployment/faded-parsons-redis -n timed-parsons -- redis-cli --scan --pattern 'stats:*'
 ```
 
-Odotettavia avaimia:
+Example keys:
 
-```text stats:task:1:set:1:v1 
+```text
+stats:task:1:set:1:v1
 stats:taskset:aggregate:1:v1
-stats student:4:task:1:set:1:v1
+stats:student:4:task:1:set:1:v1
 ```
 
 ---
 
-## Varmista suorituskykyhyöty
+## Validate Performance Improvements
 
-### Tyhjennä Redis
+To confirm that caching provides a measurable benefit, compare response times with and without cached data.
 
-Tyhjennä Redis ennen testit.
+### Clear Redis
 
-### Mittaus
+Clear Redis before starting the test.
 
-1. Avaa tilastosivu ensimmäistä kertaa.
-2. Mittaa vasteaika DevTools → Network.
-3. Päivitä sama sivu.
-4. Mittaa vasteaika uudelleen.
+### Test Procedure
 
-### Odotettu tulos
-- Ensimmäinen pyyntö = Cache Miss, Toinen pyyntö = Cache Hit
-- Toisen pyynnön tulee olla nopeampi
+- Open the statistics page for the first time.
+- Measure the request duration using the browser DevTools Network tab.
+- Refresh the page.
+- Measure the same request again.
 
-### Redis-komennot
-
-Ensimmäisellä latauksella tulisi näkyä
+### Expected Results
 
 ```text
-GET
-SET
-```
-
-Toisella latauksella pääasiassa:
-
-```text
-GET
-```
-
----
-
-### Tällä hetkellä Redis-välimuistitettu
-
-- Task Set Statistics / Overview
-- Task Setin yksittäisen tehtävän oppilaskohtainen näkymä
-- Global Statistics
----
+First request  = Cache Miss
+Second request = Cache 
