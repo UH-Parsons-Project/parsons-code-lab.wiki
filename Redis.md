@@ -2,11 +2,11 @@
 
 > ⚠️ Varmista aina ennen aloittamista työskenteletkö **staging- vai production-ympäristössä**.
 
-## 1. Kirjaudu OpenShiftiin
+## Kirjaudu OpenShiftiin
 
 Kirjaudu OpenShiftiin oikean ympäristön tokenilla.
 
-## 2. Valitse projekti
+## Valitse projekti
 
 ```bash
 oc project timed-parsons
@@ -14,7 +14,7 @@ oc project timed-parsons
 
 ---
 
-## 3. Ota Redis käyttöön
+## Ota Redis käyttöön
 
 ### Staging
 
@@ -30,7 +30,7 @@ oc apply -f manifest/production/redis.yaml
 
 ---
 
-## 4. Tarkista Redis deployment
+## Tarkista Redis deployment
 
 ### Staging
 
@@ -46,7 +46,7 @@ oc rollout status deployment/faded-parsons-redis -n timed-parsons
 
 ---
 
-## 5. Tarkista Redis-podit
+## Tarkista Redis-podit
 
 ### Staging
 
@@ -68,7 +68,7 @@ Running
 
 ---
 
-## 6. Testaa Redis-yhteys
+## Testaa Redis-yhteys
 
 Vastauksen tulee olla:
 
@@ -90,7 +90,7 @@ oc exec deployment/faded-parsons-redis -n timed-parsons -- redis-cli ping
 
 ---
 
-## 7. Tarkista Redis Service
+## Tarkista Redis Service
 
 ### Staging
 
@@ -106,7 +106,7 @@ oc get service faded-parsons-redis -n timed-parsons
 
 ---
 
-## 8. Ota sovellus käyttöön
+## Ota sovellus käyttöön
 
 ### Staging
 
@@ -122,19 +122,19 @@ oc apply -f manifest/production/deployment.yaml
 
 ---
 
-## 9. Tarkista sovelluksen deployment
+## Tarkista sovelluksen deployment
 
 Aja sama rollout-tarkistus kuin Redisille käyttäen sovelluksen deployment-nimeä.
 
 ---
 
-## 10. Tarkista sovelluksen podit
+## Tarkista sovelluksen podit
 
 Varmista, että uusi podi on käynnissä ilman virheitä.
 
 ---
 
-## 11. Tarkista lokit
+## Tarkista lokit
 
 ### Staging
 
@@ -156,7 +156,7 @@ ModuleNotFoundError: No module named 'redis'
 
 ---
 
-## 12. Testaa cache selaimella
+## Testaa cache selaimella
 
 1. Avaa sovellus.
 2. Kirjaudu opettajana.
@@ -181,7 +181,7 @@ Valmis tulos palautetaan Redisistä
 
 ---
 
-## 13. Tarkista Redis-avaimet
+## Tarkista Redis-avaimet
 
 ### Staging
 
@@ -191,63 +191,55 @@ oc exec deployment/faded-parsons-redis-staging -n timed-parsons -- redis-cli --s
 
 ### Production
 
-```bash*oc exec deployment/faded-par*ons-redis -n timed-parsons -- redi*-cli --scan --pattern 'stats:*'
-``*
+```bash oc exec deployment/faded-par*ons-redis -n timed-parsons -- redis-cli --scan --pattern 'stats:*'
+```
 
 Odotettavia avaimia:
 
-```text*stats:task:1:set:1:v1*stats:taskset:aggregate:1:v1
-stats*student:4:task:1:set:1:v1
+```text stats:task:1:set:1:v1 
+stats:taskset:aggregate:1:v1
+stats student:4:task:1:set:1:v1
 ```
 
-*--
+---
 
-*# 14. Varmista suorituskyky*yöty
+## Varmista suorituskykyhyöty
 
-### Ty*jennä Redis
+### Tyhjennä Redis
 
-Tyhj*nnä Redis ennen testi*.
+Tyhjennä Redis ennen testit.
 
 ### Mittaus
 
-1. Avaa tilastosiv* ensimmäistä kertaa.
-2.*Mittaa vasteaika DevTools → Networ*.
-3.*Päivitä sama sivu.
-4.*Mittaa vaste*ika uudelleen.
+1. Avaa tilastosivu ensimmäistä kertaa.
+2. Mittaa vasteaika DevTools → Network.
+3. Päivitä sama sivu.
+4. Mittaa vasteaika uudelleen.
 
-### Odotettu tulos*
-- Ensimmäinen pyyntö = Cache Miss*- Toinen pyyntö = Cache Hit
-- To*sen py*nnön tulee olla nopeampi
+### Odotettu tulos
+- Ensimmäinen pyyntö = Cache Miss, Toinen pyyntö = Cache Hit
+- Toisen pyynnön tulee olla nopeampi
 
-### Redi*-komennot
+### Redis-komennot
 
-Ensimmä*sellä latauksella tulisi näkyä*
+Ensimmäisellä latauksella tulisi näkyä
 
 ```text
 GET
 SET
 ```
 
-Toisella la*auksella pääasiassa:
+Toisella latauksella pääasiassa:
 
 ```text
 GET
-*``
+```
 
 ---
 
-##*Tällä hetkellä Redis-välimuistitet*u
+###Tällä hetkellä Redis-välimuistitettu
 
-- Task Set Statistics / Overvie*
-- Task*Set*n yksittäisen tehtävän oppilasko*tainen näkymä
+- Task Set Statistics / Overview
+- Task Setin yksittäisen tehtävän oppilaskohtainen näkymä
 - Global Statistics
-*---
-
-## Muista
-
-⚠️*Kun Redis-koodiin tehdään muut*ksia:
-
-- Redis pitää päivittää Ope*Shiftiin.
-- Mu*t*kset pitää ottaa käyttöön sekä sta*ingissa että tuotannossa.
-- Varmis*a aina huolellisesti missä ympäris*össä työskentelet ennen komentojen*suorittamista.
-````*
+---
