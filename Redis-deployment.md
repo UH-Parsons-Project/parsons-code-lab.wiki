@@ -1,4 +1,4 @@
-# RRedisin käyttöönotto ja toiminnan varmistus
+# Redisin käyttöönotto ja toiminnan varmistus
 
 > ⚠️ Varmista aina ennen aloittamista työskenteletkö **staging- vai production-ympäristössä**.
 
