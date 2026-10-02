@@ -237,7 +237,7 @@ GET
 
 ---
 
-###Tällä hetkellä Redis-välimuistitettu
+### Tällä hetkellä Redis-välimuistitettu
 
 - Task Set Statistics / Overview
 - Task Setin yksittäisen tehtävän oppilaskohtainen näkymä
