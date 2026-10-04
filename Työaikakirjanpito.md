@@ -218,5 +218,5 @@
 | 29.9. | 5:00 | Redis käyttöön prodilla, testailua ja monitorointia sekä ohjeita paremmaksi ja prodi lisät |
 | 01.10. | 0:30 | Redis cache ajan nosto ja testailu stagingillä |
 | 02.10. | 1:30 | Redis cache nosto prodiin ja wiki sivujen tekeminen |
-| 03.10. | 3:30 | General guidance boxin muutos, testailu ja release |
+| 04.10. | 3:30 | General guidance boxin muutos, testailu ja release |
 | yht   | 100 | | 
