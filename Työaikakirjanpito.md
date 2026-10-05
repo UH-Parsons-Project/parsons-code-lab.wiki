@@ -219,5 +219,5 @@
 | 01.10. | 0:30 | Redis cache ajan nosto ja testailu stagingillä |
 | 02.10. | 1:30 | Redis cache nosto prodiin ja wiki sivujen tekeminen |
 | 04.10. | 3:30 | General guidance boxin muutos, testailu ja release |
-| 05.10. | 8:00 | Edit toiminto taskin infoille sekä unit ja playwright testit niille, taskpreview sulku toiminto |
+| 05.10. | 8:00 | Edit toiminto taskin infoille sekä unit ja playwright testit niille, taskpreview sulku toiminto, release |
 | yht   | 108 | | 
