@@ -42,7 +42,8 @@
 | 3.10 | 1:20 | UI-muutokset task set listiin |
 | 4.10 | 3:20 | Avautumistila listanäkymään |
 | 5.10 | 2:30 | Avatumistila task set overviewin |
-| yht | 108:20 | |
+| 6.10 | 1:30 | task set open status valmis |
+| yht | 109:50 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
