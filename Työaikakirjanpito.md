@@ -40,7 +40,9 @@
 | 30.9 | 4:45 | task-setin uudelleennimeys + testit |
 | 2.10 | 5:30 | task setin kopiointi valmis ja task setin open status-issuen aloitus |
 | 3.10 | 1:20 | UI-muutokset task set listiin |
-| yht | 102:20 | |
+| 4.10 | 3:20 | Avautumistila listanäkymään |
+| 5.10 | 2:30 | Avatumistila task set overviewin |
+| yht | 108:20 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
