@@ -165,7 +165,8 @@
 | 18.9. | 2:00 | Bugi korjauksia, Hot reload toiminnon lisääminen devausta varten |
 | 21.9. | 4:00 | Deactive merkintä stundent-attempts näkymään, tehtävän kopionti ominaisuus |
 | 2.10. | 4:00 | Listan luonnin pikkusäätöjä, local seedin päivittäminen |
-| yht   | 161:15 | | 
+| 8.10. | 3:00 | Opettajan menun muutokset, tehtävälistan voi pinnata |
+| yht   | 164:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
