@@ -231,7 +231,7 @@ flowchart LR
 | `GET` | `/` | None | `templates/teacher/index.html` | Public landing / home page |
 | `GET` | `/teacher-dashboard` | Teacher (JWT/cookie) | `templates/teacher/teacher-dashboard.html` | Teacher dashboard selector |
 | `GET` | `/teacher/profile` | Teacher (JWT/cookie) | `templates/teacher/teacher-profile.html` | Teacher profile page |
-| `GET` | `/teacher-register` | None | `templates/teacher/teacher-register.html` | Teacher registration page |
+| `GET` | `/teacher-register` | None | `templates/teacher/teacher-registration.html` | Teacher registration page |
 | `GET` | `/instructions` | None | `templates/teacher/instructions.html` | Teacher public instructions |
 | `GET` | `/instructions/teacher-content` | Teacher (JWT/cookie) | `templates/teacher/instructions-teacher-fragment.html` | Authenticated instructions content fragment |
 | `GET` | `/internal/saml-test` | SAML Enabled | `templates/teacher/saml-test.html` | Internal test page for SAML SSO integration |
@@ -246,7 +246,7 @@ flowchart LR
 | `GET` | `/student-attempts` | Teacher (JWT/cookie) | `templates/statistic/student-attempts.html` | Student attempt browser UI |
 | `GET` | `/student-task-statistics` | Teacher (JWT/cookie) | `templates/statistic/student-task-statistics.html` | Per-student task telemetry statistics UI |
 | `GET` | `/student-start-task` | Student session | `templates/student/student-start-task.html` | Generic student task start page |
-| `GET` | `/student-register` | None | `templates/student/student-register.html` | Student registration page |
+| `GET` | `/student-register` | None | `templates/student/student-registration.html` | Student registration page |
 | `GET` | `/student/profile` | Student session | `templates/student/student-profile.html` | Student profile and joined sets page |
 | `GET` | `/{username}/set/{unique_link_code}` | None | `templates/student/student-index.html` | Student entry page (redirects to `/tasks` if enrolled) |
 | `GET` | `/{username}/set/{unique_link_code}/tasks` | Student session | `templates/task/task-set.html` | Task list page for an enrolled set |
