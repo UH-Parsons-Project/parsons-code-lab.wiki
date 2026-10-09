@@ -229,4 +229,5 @@
 | 06.10. | 3:00 | Poistettu vähän toisteisuutta ja aloitettu refactorointia kahteen yli isoon tiedostoon |
 | 07.10. | 6:30 | Refactoroitu kaksi liian isoa tiedostoa ja pari uutta unittestiä |
 | 08.10. | 1:30 | Vaihderru rekisteröinti näkymän termi ja sen viittaukset, sekä testit korjattu muutoksen jälkeen |
-| yht   | 119 | | 
+| 09.10. | 6:00 | Task details delete button, HTML footer ja testailua |
+| yht   | 125 | | 
