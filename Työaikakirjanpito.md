@@ -230,4 +230,5 @@
 | 07.10. | 6:30 | Refactoroitu kaksi liian isoa tiedostoa ja pari uutta unittestiä |
 | 08.10. | 1:30 | Vaihderru rekisteröinti näkymän termi ja sen viittaukset, sekä testit korjattu muutoksen jälkeen |
 | 09.10. | 6:00 | Task details delete button, HTML footer ja testailua, pyJWT upgrade |
+| 10.10. | 0:30 | npm riippuvuuksia upgradettu |
 | yht   | 125 | | 
