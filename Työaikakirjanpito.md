@@ -192,7 +192,8 @@
 | 29.9. | 0:30 | blokkien inline-muokkauksen debuggaus. |
 | 30.9. | 1:20 | blokkien inline-muokkaus saatu valmiiksi. |
 | 1.10. | 1:30 | testien kirjoittamista. |
-| yht   | 24:35 | | 
+| 11.10.| 4:00 | unit testien kirjoittamista. |
+| yht   | 28:35 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
