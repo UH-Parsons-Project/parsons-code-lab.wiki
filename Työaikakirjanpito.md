@@ -233,5 +233,6 @@
 | 08.10. | 1:30 | Vaihderru rekisteröinti näkymän termi ja sen viittaukset, sekä testit korjattu muutoksen jälkeen |
 | 09.10. | 6:00 | Task details delete button, HTML footer ja testailua, pyJWT upgrade |
 | 10.10. | 0:30 | Npm riippuvuuksia upgradettu |
-| 11.10. | 3:00 | basic info scrollaus ja not yet complete renderöinti |
+| 11.10. | 3:00 | Basic info scrollaus ja not yet complete renderöinti |
+| 12.10. | 4:30 | Task set overview korjaukset, Next task button korjaus ja playwright kuntoon, uusien juttujen testailua isommalla datalla prodissa, pr läpikäyntiä ja release | 
 | yht   | 128:30 | | 
