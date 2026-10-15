@@ -169,7 +169,8 @@
 | 21.9. | 4:00 | Deactive merkintä stundent-attempts näkymään, tehtävän kopionti ominaisuus |
 | 2.10. | 4:00 | Listan luonnin pikkusäätöjä, local seedin päivittäminen |
 | 8.10. | 3:00 | Opettajan menun muutokset, tehtävälistan voi pinnata |
-| yht   | 164:15 | | 
+| 15.10.| 2:00 | Tehtävän kopiointi nappi task details näkymään, CSV faded task statuksen korjaus |
+| yht   | 166:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
