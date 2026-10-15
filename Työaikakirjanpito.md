@@ -45,7 +45,10 @@
 | 6.10 | 3:50 | task set open status valmis + opiskelijan harjoitustehtävän vaikeus-issuen aloitus|
 | 7.10 | 4:45 | opiskelijan harjoitustehtävän nykyisen arkkitehtuurin tutkiminen ja korvaavan ratkaisun suunnittelu |
 | 8.10 | 4:30 | if-else esittelytehtävä korvattu print palikoilla |
-| yht | 121:25 | |
+| 13.10 | 3:30 | ui-changes |
+| 14.10 | 2:30 | indentation warm up task |
+| 15.10 | 1:20 | indentation warm up task |
+| yht | 128:45 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
