@@ -198,7 +198,8 @@
 | 1.10. | 1:30 | testien kirjoittamista. |
 | 11.10.| 4:00 | unit testien kirjoittamista. |
 | 12.10.| 1:00 | lisää unit testien kirjoittamista.|
-| yht   | 29:35 | | 
+| 16.10.| 1:00 | Previkkabugi korjattu. |
+| yht   | 30:35 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
