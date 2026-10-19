@@ -241,4 +241,5 @@
 | 11.10. | 3:00 | Basic info scrollaus ja not yet complete renderöinti |
 | 12.10. | 4:30 | Task set overview korjaukset, Next task button korjaus ja playwright kuntoon, uusien juttujen testailua isommalla datalla prodissa, pr läpikäyntiä ja release | 
 | 15.10. | 4:00 | Task settien järjestys muutos, unittesti ja testailua |
-| yht   | 137 | | 
+| 16.10. | 6:00 | refactorointia |
+| yht   | 143 | | 
