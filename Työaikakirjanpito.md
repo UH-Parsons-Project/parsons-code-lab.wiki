@@ -243,4 +243,5 @@
 | 15.10. | 4:00 | Task settien järjestys muutos, unittesti ja testailua |
 | 16.10. | 6:00 | refactorointia |
 | 19.10. | 5:00 | Observe moden suunnittelu ja aloitus |
-| yht   | 147 | | 
+| 20.10. | 6:00 | Observe mode stagingille ja playwright |
+| yht   | 153 | | 
