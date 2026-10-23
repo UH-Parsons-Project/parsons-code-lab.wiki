@@ -171,7 +171,8 @@
 | 8.10. | 3:00 | Opettajan menun muutokset, tehtävälistan voi pinnata |
 | 15.10.| 2:00 | Tehtävän kopiointi nappi task details näkymään, CSV faded task statuksen korjaus |
 | 22.10.| 2:00 | Opettajan puolen login sivun luonti, playwright testien päivittäminen |
-| yht   | 168:15 | | 
+| 23.10.| 4:00 | Login sivun viimeistely, HY-logout implementointi, SP-rekisterin päivittäminen |
+| yht   | 172:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
