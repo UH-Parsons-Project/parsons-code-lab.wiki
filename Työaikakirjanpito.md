@@ -170,7 +170,8 @@
 | 2.10. | 4:00 | Listan luonnin pikkusäätöjä, local seedin päivittäminen |
 | 8.10. | 3:00 | Opettajan menun muutokset, tehtävälistan voi pinnata |
 | 15.10.| 2:00 | Tehtävän kopiointi nappi task details näkymään, CSV faded task statuksen korjaus |
-| yht   | 166:15 | | 
+| 22.10.| 2:00 | Opettajan puolen login sivun luonti, playwright testien päivittäminen |
+| yht   | 168:15 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
