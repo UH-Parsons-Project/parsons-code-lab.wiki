@@ -247,4 +247,5 @@
 | 19.10. | 5:00 | Observe moden suunnittelu ja aloitus |
 | 20.10. | 6:00 | Observe mode stagingille, playwright ja pr testaus|
 | 23.10. | 1:00 | Observe moden muokkauksia ja release |
+| 24.10. | 0:30 | teacher dashboard linkki |
 | yht   | 154 | | 
