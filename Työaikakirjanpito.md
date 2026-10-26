@@ -47,8 +47,9 @@
 | 8.10 | 4:30 | if-else esittelytehtävä korvattu print palikoilla |
 | 13.10 | 3:30 | ui-changes |
 | 14.10 | 2:30 | indentation warm up task |
-| 15.10 | 1:20 | indentation warm up task |
-| yht | 128:45 | |
+| 15.10 | 1:20 | warm up task changes |
+| 26.10 | 2:20 | warm up task valmis + seuraavan storyn aloittelu|
+| yht | 131:05 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
