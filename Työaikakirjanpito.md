@@ -251,4 +251,6 @@
 | 23.10. | 1:00 | Observe moden muokkauksia ja release |
 | 24.10. | 0:30 | teacher dashboard linkki |
 | 25.10. | 0:30 | preview napin muokkaus |
+| 26.10. | 5:00 | taskoverviewille student filtteröinti ja sorttaus, playwright, testailua |
+| 27.10. | 5:30 | kaikki filtteröinnit muutettu samalle tyylille vastaamaan designiä. haavoittuvuuksia korjattu ja uudet imaget tarkistettu. testailua |
 | yht   | 155 | | 
