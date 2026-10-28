@@ -50,7 +50,8 @@
 | 15.10 | 1:20 | warm up task changes |
 | 26.10 | 2:20 | warm up task valmis + seuraavan storyn aloittelu|
 | 27.10 | 5:30 | teacher dashboard-storyn aloitus + tietoturvamietintöjä |
-| yht | 136:35 | |
+| 28.10 | 5:00 | alustava teacher dashboard ja testit |
+| yht | 141:35 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
