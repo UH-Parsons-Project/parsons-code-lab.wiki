@@ -254,4 +254,5 @@
 | 25.10. | 0:30 | preview napin muokkaus |
 | 26.10. | 5:00 | taskoverviewille student filtteröinti ja sorttaus, playwright, testailua |
 | 27.10. | 5:30 | kaikki filtteröinnit muutettu samalle tyylille vastaamaan designiä. haavoittuvuuksia korjattu ja uudet imaget tarkistettu. release.  testailua |
-| yht   | 165:30 | | 
+| 28.10. | 2:30 | task attemptille onnistumis prosentti, task statistics sibun uudelleen järjestelyä ja tyylittelyä, unistestejä |
+| yht   | 168 | | 
