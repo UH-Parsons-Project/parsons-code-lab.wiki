@@ -256,4 +256,5 @@
 | 26.10. | 5:00 | taskoverviewille student filtteröinti ja sorttaus, playwright, testailua |
 | 27.10. | 5:30 | kaikki filtteröinnit muutettu samalle tyylille vastaamaan designiä. haavoittuvuuksia korjattu ja uudet imaget tarkistettu. release.  testailua |
 | 28.10. | 2:30 | task attemptille onnistumis prosentti, task statistics sibun uudelleen järjestelyä ja tyylittelyä, unistestejä |
-| yht   | 168 | | 
+| 29.10. | 2:00 | Initial Events csv laajennus ja unittesti |
+| yht   | 170 | | 
