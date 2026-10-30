@@ -52,7 +52,8 @@
 | 27.10 | 5:30 | teacher dashboard-storyn aloitus + tietoturvamietintöjä |
 | 28.10 | 5:00 | alustava teacher dashboard ja testit |
 | 29.10 | 6:10 | issue teacher dashboard välilehdet valmis |
-| yht | 147:45 | |
+| 30.10 | 5:50 | uuden issuen aloitus, lisätietoja zip tiedoston lataukseen |
+| yht | 153:35 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
