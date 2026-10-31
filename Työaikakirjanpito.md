@@ -206,7 +206,8 @@
 | 11.10.| 4:00 | unit testien kirjoittamista. |
 | 12.10.| 1:00 | lisää unit testien kirjoittamista.|
 | 16.10.| 1:30 | Previkkabugi korjattu + aloiteltu turvallisuuden tarkastelua. |
-| yht   | 31:05 | | 
+| 31.10.| 2:00 | Turvallisuuden tarkastelua.|
+| yht   | 33:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
