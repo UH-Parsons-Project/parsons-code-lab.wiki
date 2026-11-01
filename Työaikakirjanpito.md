@@ -259,4 +259,6 @@
 | 27.10. | 5:30 | kaikki filtteröinnit muutettu samalle tyylille vastaamaan designiä. haavoittuvuuksia korjattu ja uudet imaget tarkistettu. release.  testailua |
 | 28.10. | 2:30 | task attemptille onnistumis prosentti, task statistics sibun uudelleen järjestelyä ja tyylittelyä, unistestejä |
 | 29.10. | 2:00 | Initial Events csv laajennus ja unittesti |
-| yht   | 170 | | 
+| 31.10. | 2:00 | Csv korjausta ja testausta | 
+| 01.11. | 3:00 | Csv korjauta sen testausta ja testit kuntoon, release ja pari vurnea korjattu |
+| yht   | 176 | | 
