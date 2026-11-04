@@ -53,7 +53,9 @@
 | 28.10 | 5:00 | alustava teacher dashboard ja testit |
 | 29.10 | 6:10 | issue teacher dashboard välilehdet valmis |
 | 30.10 | 5:50 | uuden issuen aloitus, lisätietoja zip tiedoston lataukseen |
-| yht | 153:35 | |
+| 3.11 | 6:10 | zip-latauksen muutokset valmis |
+| 4.11 | 1:30 | student warm-up korjaukset ja docker vääntöä |
+| yht | 161:05 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
