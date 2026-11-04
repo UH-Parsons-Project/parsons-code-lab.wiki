@@ -180,7 +180,8 @@
 | 22.10.| 2:00 | Opettajan puolen login sivun luonti, playwright testien päivittäminen |
 | 23.10.| 4:00 | Login sivun viimeistely, HY-logout implementointi, SP-rekisterin päivittäminen |
 | 3.11. | 4:30 | HY-logout konffaamista |
-| yht   | 176:45 | | 
+| 4.11. | 2:00 | HY-logout päivittämistä |
+| yht   | 178:45 | | 
 
 ## Victoria Khoreva
 | päivä | aika | mitä tein  |
