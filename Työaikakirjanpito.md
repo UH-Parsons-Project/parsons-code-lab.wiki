@@ -213,7 +213,8 @@
 | 16.10.| 1:30 | Previkkabugi korjattu + aloiteltu turvallisuuden tarkastelua. |
 | 31.10.| 2:00 | Turvallisuuden tarkastelua.|
 | 07.11.| 2:00 | Task set api endpoint nyt piilotettu ei-autentikoituneilta käyttäjiltä. Testit feilaa, pitää korjata.|
-| yht   | 35:05 | | 
+| 08.11.| 2:00 | Eilisen jutun debuggaus + UI-säätö. |
+| yht   | 37:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
