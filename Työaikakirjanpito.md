@@ -56,7 +56,8 @@
 | 3.11 | 6:10 | zip-latauksen muutokset valmis |
 | 4.11 | 1:30 | student warm-up korjaukset ja docker vääntöä |
 | 5.11 | 5:30 | Korjauksia vanhoihin ominaisuuksiin + uuden storyn aloitus |
-| yht | 166:35 | |
+| 9.11 | 5:10 | Student attempts ui-suunnittelu ja koodaus |
+| yht | 171:45 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
