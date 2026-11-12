@@ -57,7 +57,9 @@
 | 4.11 | 1:30 | student warm-up korjaukset ja docker vääntöä |
 | 5.11 | 5:30 | Korjauksia vanhoihin ominaisuuksiin + uuden storyn aloitus |
 | 9.11 | 5:10 | Student attempts ui-suunnittelu ja koodaus |
-| yht | 171:45 | |
+| 10.11 | 4:20 | Student average-feat koodaus |
+| 12.11 | 2:30 | Student average-feat valmis |
+| yht | 177:35 | |
 
 ## Sebastian Olander
 | päivä | aika | mitä tein  |
