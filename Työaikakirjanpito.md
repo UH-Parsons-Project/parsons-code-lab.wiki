@@ -218,7 +218,8 @@
 | 07.11.| 2:00 | Task set api endpoint nyt piilotettu ei-autentikoituneilta käyttäjiltä. Testit feilaa, pitää korjata.|
 | 08.11.| 2:00 | Eilisen jutun debuggaus + UI-säätö. |
 | 19.12.| 0:10 | Pitkittyneen tauon jälkeen jälleen UI-säätöä :D|
-| yht   | 37:15 | | 
+| 20.12.| 1:30 | Student attempts sivun ulkoasu päivitetty. |
+| yht   | 38:45 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
