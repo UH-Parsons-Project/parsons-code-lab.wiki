@@ -219,7 +219,8 @@
 | 08.11.| 2:00 | Eilisen jutun debuggaus + UI-säätö. |
 | 19.12.| 0:10 | Pitkittyneen tauon jälkeen jälleen UI-säätöä :D|
 | 20.12.| 1:30 | Student attempts sivun ulkoasu päivitetty. |
-| yht   | 38:45 | | 
+| 21.12.| 5:10 | Heatmap-koodin tutkiminen, uuden sorttauksen suunnittelu, toteutuksen aloittelu. |
+| yht   | 43:55 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
