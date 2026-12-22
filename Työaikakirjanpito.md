@@ -220,7 +220,8 @@
 | 19.12.| 0:10 | Pitkittyneen tauon jälkeen jälleen UI-säätöä :D|
 | 20.12.| 1:30 | Student attempts sivun ulkoasu päivitetty. |
 | 21.12.| 5:10 | Heatmap-koodin tutkiminen, uuden sorttauksen suunnittelu, toteutuksen aloittelu. |
-| yht   | 43:55 | | 
+| 22.12.| 3:10 | Heatmap-sorttaus tehtävän perusteella tehty, alettu suunnitella aakkosjärjestyksen sorttauksen napin siirtämistä. |
+| yht   | 47:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
