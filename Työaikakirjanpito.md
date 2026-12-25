@@ -222,7 +222,8 @@
 | 21.12.| 5:10 | Heatmap-koodin tutkiminen, uuden sorttauksen suunnittelu, toteutuksen aloittelu. |
 | 22.12.| 3:10 | Heatmap-sorttaus tehtävän perusteella tehty, alettu suunnitella aakkosjärjestyksen sorttauksen napin siirtämistä. |
 | 24.12.| 2:00 | Säätöä heatmap-aakkossorttausnapin siirron kanssa. |
-| yht   | 49:05 | | 
+| 25.12.| 5:00 | Heatmap-järjestelyt tehty loppuun.
+| yht   | 54:05 | | 
 
 ## Santeri Silvennoinen
 | päivä | aika | mitä tein  |
